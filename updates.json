@@ -1,0 +1,1926 @@
+[
+ {
+  "generated_at": "2026-12-19T07:38:54Z",
+  "deployed_at": "2026-12-19T07:38:54Z",
+  "n_rows": 8933,
+  "models": 10,
+  "benchmarks": 52,
+  "results": 520,
+  "note": "Earliest update on record."
+ },
+ {
+  "generated_at": "2026-12-19T19:46:49Z",
+  "deployed_at": "2026-12-19T19:47:07Z",
+  "n_rows": 16731,
+  "models": 11,
+  "benchmarks": 67,
+  "results": 727,
+  "added": {
+   "results": 207,
+   "removed": 0,
+   "new_models": [
+    "BMC-LongCLIP"
+   ],
+   "new_benchmarks": [
+    "ARCH (Pathology textbooks)",
+    "BloodMNIST",
+    "BreastMNIST",
+    "ChestMNIST",
+    "DermaMNIST",
+    "OCTMNIST",
+    "Open-I (IU X-ray)",
+    "OrganAMNIST",
+    "OrganCMNIST",
+    "OrganSMNIST",
+    "PathMNIST",
+    "PneumoniaMNIST",
+    "ROCOv2 (Radiology)",
+    "RetinaMNIST",
+    "TissueMNIST"
+   ],
+   "by_model": [
+    {
+     "model": "BMC-LongCLIP",
+     "results": 67
+    },
+    {
+     "model": "PMC-CLIP",
+     "results": 14
+    },
+    {
+     "model": "BioLoom (DFN-2B)",
+     "results": 14
+    },
+    {
+     "model": "CoCa ViT-L/14 (LAION-2B, MSCOCO-ft)",
+     "results": 14
+    },
+    {
+     "model": "BMC-CLIP-CF",
+     "results": 14
+    },
+    {
+     "model": "Panel2Patch",
+     "results": 14
+    },
+    {
+     "model": "BiomedCLIP",
+     "results": 14
+    },
+    {
+     "model": "OpenCLIP ViT-L/14 (CommonPool-XL)",
+     "results": 14
+    },
+    {
+     "model": "MedPMC-CLIP",
+     "results": 14
+    },
+    {
+     "model": "MedSigLIP",
+     "results": 14
+    },
+    {
+     "model": "E-Gemma-BioMed",
+     "results": 14
+    }
+   ]
+  },
+  "note": "New overview intro and wider page layout."
+ },
+ {
+  "generated_at": "2026-12-19T19:46:49Z",
+  "deployed_at": "2026-12-19T19:57:41Z",
+  "n_rows": 16731,
+  "models": 11,
+  "benchmarks": 67,
+  "results": 727,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Overview: retrieval score is now the mean over the retrieval tasks every model has been run on (it was blank while ROCOv2 was only run for one model)."
+ },
+ {
+  "generated_at": "2026-12-19T19:46:49Z",
+  "deployed_at": "2026-12-19T20:08:44Z",
+  "n_rows": 16731,
+  "models": 11,
+  "benchmarks": 67,
+  "results": 727,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Text and captions use the full page width; top bar aligned with the 10% page margins."
+ },
+ {
+  "generated_at": "2026-12-19T19:46:49Z",
+  "deployed_at": "2026-12-19T20:10:17Z",
+  "n_rows": 16731,
+  "models": 11,
+  "benchmarks": 67,
+  "results": 727,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Overview leaderboard caption rewritten; zero-shot described by its number of tasks."
+ },
+ {
+  "generated_at": "2026-12-19T19:46:49Z",
+  "deployed_at": "2026-12-19T20:14:38Z",
+  "n_rows": 16731,
+  "models": 11,
+  "benchmarks": 67,
+  "results": 727,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "New Submit page: submit a model (Hugging Face) or a task (data on Hugging Face), with rules and GitHub submission forms."
+ },
+ {
+  "generated_at": "2026-12-19T19:46:49Z",
+  "deployed_at": "2026-12-19T20:16:02Z",
+  "n_rows": 16731,
+  "models": 11,
+  "benchmarks": 67,
+  "results": 727,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Overview reports zero-shot macro-F1 instead of accuracy."
+ },
+ {
+  "generated_at": "2026-12-19T20:20:18Z",
+  "deployed_at": "2026-12-19T20:20:20Z",
+  "n_rows": 16931,
+  "models": 11,
+  "benchmarks": 67,
+  "results": 737,
+  "added": {
+   "results": 10,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": [
+    {
+     "model": "PMC-CLIP",
+     "results": 1
+    },
+    {
+     "model": "MedSigLIP",
+     "results": 1
+    },
+    {
+     "model": "OpenCLIP ViT-L/14 (CommonPool-XL)",
+     "results": 1
+    },
+    {
+     "model": "E-Gemma-BioMed",
+     "results": 1
+    },
+    {
+     "model": "BMC-CLIP-CF",
+     "results": 1
+    },
+    {
+     "model": "BiomedCLIP",
+     "results": 1
+    },
+    {
+     "model": "MedPMC-CLIP",
+     "results": 1
+    },
+    {
+     "model": "Panel2Patch",
+     "results": 1
+    },
+    {
+     "model": "CoCa ViT-L/14 (LAION-2B, MSCOCO-ft)",
+     "results": 1
+    },
+    {
+     "model": "BioLoom (DFN-2B)",
+     "results": 1
+    }
+   ]
+  },
+  "note": "ROCOv2 retrieval results added for all models."
+ },
+ {
+  "generated_at": "2026-12-19T20:20:18Z",
+  "deployed_at": "2026-12-19T20:24:48Z",
+  "n_rows": 16931,
+  "models": 11,
+  "benchmarks": 67,
+  "results": 737,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Eval set renamed to BIOMEDICA's eval set (was labelled BioLoom); model names link to their paper or Hugging Face card; Compare bars point toward the better model; single 'Submit a model / task' button."
+ },
+ {
+  "generated_at": "2026-12-19T20:20:18Z",
+  "deployed_at": "2026-12-20T05:26:17Z",
+  "n_rows": 16931,
+  "models": 11,
+  "benchmarks": 67,
+  "results": 737,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Overview: shortened hero intro text"
+ },
+ {
+  "generated_at": "2026-12-19T20:20:18Z",
+  "deployed_at": "2026-12-20T05:38:53Z",
+  "n_rows": 16931,
+  "models": 11,
+  "benchmarks": 67,
+  "results": 737,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Overview: reworded hero intro (contrastive VLMs, multimodal biomedical tasks)"
+ },
+ {
+  "generated_at": "2026-12-19T20:20:18Z",
+  "deployed_at": "2026-12-20T05:41:40Z",
+  "n_rows": 16931,
+  "models": 11,
+  "benchmarks": 67,
+  "results": 737,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Overview: rewrote leaderboard caption (task counts per setting, incl. 5 linear-probe datasets)"
+ },
+ {
+  "generated_at": "2026-12-19T20:20:18Z",
+  "deployed_at": "2026-12-20T05:43:55Z",
+  "n_rows": 16931,
+  "models": 11,
+  "benchmarks": 67,
+  "results": 737,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Overview: added a Params column to the leaderboard"
+ },
+ {
+  "generated_at": "2026-12-19T20:20:18Z",
+  "deployed_at": "2026-12-20T05:45:19Z",
+  "n_rows": 16931,
+  "models": 11,
+  "benchmarks": 67,
+  "results": 737,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Retrieval: dropped the 'same caption' prefix from BioMedFlickr column labels"
+ },
+ {
+  "generated_at": "2026-12-19T20:20:18Z",
+  "deployed_at": "2026-12-20T05:48:20Z",
+  "n_rows": 16931,
+  "models": 11,
+  "benchmarks": 67,
+  "results": 737,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Removed the 'By publication year' plots from all tabs"
+ },
+ {
+  "generated_at": "2026-12-20T05:54:46Z",
+  "deployed_at": "2026-12-20T05:57:41Z",
+  "n_rows": 16931,
+  "models": 11,
+  "benchmarks": 67,
+  "results": 737,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Retrieval: 95% bootstrap CIs on the mean R@1 (overview + mean plot) and per-task tables; MedPMC-CLIP paper link and year (2026)"
+ },
+ {
+  "generated_at": "2026-12-20T05:54:46Z",
+  "deployed_at": "2026-12-20T06:07:50Z",
+  "n_rows": 16931,
+  "models": 11,
+  "benchmarks": 67,
+  "results": 737,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Overview: Random (chance) reference row in the leaderboard (scripts/random_baseline.py)"
+ },
+ {
+  "generated_at": "2026-12-20T05:54:46Z",
+  "deployed_at": "2026-12-20T06:17:07Z",
+  "n_rows": 16931,
+  "models": 11,
+  "benchmarks": 67,
+  "results": 737,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Overview: chance-level tick on each leaderboard score bar"
+ },
+ {
+  "generated_at": "2026-12-20T05:54:46Z",
+  "deployed_at": "2026-12-20T06:28:33Z",
+  "n_rows": 16931,
+  "models": 11,
+  "benchmarks": 67,
+  "results": 737,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Overview: subtler chance tick on leaderboard bars"
+ },
+ {
+  "generated_at": "2026-12-20T05:54:46Z",
+  "deployed_at": "2026-12-20T06:34:53Z",
+  "n_rows": 16931,
+  "models": 11,
+  "benchmarks": 67,
+  "results": 737,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Overview: chance tick on the hero tile bars"
+ },
+ {
+  "generated_at": "2026-12-20T05:54:46Z",
+  "deployed_at": "2026-12-20T06:36:55Z",
+  "n_rows": 16931,
+  "models": 11,
+  "benchmarks": 67,
+  "results": 737,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Overview: rank badges (medals) in the leaderboard"
+ },
+ {
+  "generated_at": "2026-12-20T06:57:00Z",
+  "deployed_at": "2026-12-20T06:58:59Z",
+  "n_rows": 16931,
+  "models": 11,
+  "benchmarks": 67,
+  "results": 737,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Zero-shot tab: 'Zero-shot overall' naming, F1 first; models-on-x column chart beside the size plot; full-width task-spread box plot; by-domain F1 table with CIs (same style as the ranking); same layout on retrieval and linear probe"
+ },
+ {
+  "generated_at": "2026-12-20T06:57:00Z",
+  "deployed_at": "2026-12-20T07:19:07Z",
+  "n_rows": 16931,
+  "models": 11,
+  "benchmarks": 67,
+  "results": 737,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Per-model colours on charts; tab order (ranking before by-domain); results tables: chance row, answer options per task, zero-shot F1/Accuracy switch (F1 default), metric shown once; link preview image + Open Graph tags"
+ },
+ {
+  "generated_at": "2026-12-20T06:57:00Z",
+  "deployed_at": "2026-12-20T07:23:57Z",
+  "n_rows": 16931,
+  "models": 11,
+  "benchmarks": 67,
+  "results": 737,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "By model size: model names shown on hover only"
+ },
+ {
+  "generated_at": "2026-12-20T06:57:00Z",
+  "deployed_at": "2026-12-20T07:25:38Z",
+  "n_rows": 16931,
+  "models": 11,
+  "benchmarks": 67,
+  "results": 737,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Zero-shot chart caption reworded"
+ },
+ {
+  "generated_at": "2026-12-20T06:57:00Z",
+  "deployed_at": "2026-12-20T07:27:54Z",
+  "n_rows": 16931,
+  "models": 11,
+  "benchmarks": 67,
+  "results": 737,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Softer bar colours (tint + outline, like the box plot)"
+ },
+ {
+  "generated_at": "2026-12-20T06:57:00Z",
+  "deployed_at": "2026-12-20T07:29:39Z",
+  "n_rows": 16931,
+  "models": 11,
+  "benchmarks": 67,
+  "results": 737,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "By model size caption shortened"
+ },
+ {
+  "generated_at": "2026-12-20T06:57:00Z",
+  "deployed_at": "2026-12-20T07:39:35Z",
+  "n_rows": 16931,
+  "models": 11,
+  "benchmarks": 67,
+  "results": 737,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Overall ranking tables: Params column"
+ },
+ {
+  "generated_at": "2026-12-20T06:57:00Z",
+  "deployed_at": "2026-12-20T07:42:20Z",
+  "n_rows": 16931,
+  "models": 11,
+  "benchmarks": 67,
+  "results": 737,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Zero-shot: ROC-curve panel (4th plot) beside task spread; AUC removed from the bar-chart switch"
+ },
+ {
+  "generated_at": "2026-12-20T06:57:00Z",
+  "deployed_at": "2026-12-20T07:47:18Z",
+  "n_rows": 16931,
+  "models": 11,
+  "benchmarks": 67,
+  "results": 737,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "ROC curves: no legend; model name and AUC on hover"
+ },
+ {
+  "generated_at": "2026-12-20T06:57:00Z",
+  "deployed_at": "2026-12-20T07:51:01Z",
+  "n_rows": 16931,
+  "models": 11,
+  "benchmarks": 67,
+  "results": 737,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Smaller model names on chart x-axes"
+ },
+ {
+  "generated_at": "2026-12-20T06:57:00Z",
+  "deployed_at": "2026-12-20T07:52:45Z",
+  "n_rows": 16931,
+  "models": 11,
+  "benchmarks": 67,
+  "results": 737,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Zero-shot: ROC as 2nd plot (size moved beside task spread); section nav 'By domain' label; metric switch removed (F1 throughout)"
+ },
+ {
+  "generated_at": "2026-12-20T06:57:00Z",
+  "deployed_at": "2026-12-20T07:54:58Z",
+  "n_rows": 16931,
+  "models": 11,
+  "benchmarks": 67,
+  "results": 737,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Zero-shot intro text reworded"
+ },
+ {
+  "generated_at": "2026-12-20T06:57:00Z",
+  "deployed_at": "2026-12-20T07:57:18Z",
+  "n_rows": 16931,
+  "models": 11,
+  "benchmarks": 67,
+  "results": 737,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Header: GitHub button; BIOMEDICA Bench wordmark links to Hugging Face"
+ },
+ {
+  "generated_at": "2026-12-20T06:57:00Z",
+  "deployed_at": "2026-12-20T08:14:03Z",
+  "n_rows": 16931,
+  "models": 11,
+  "benchmarks": 67,
+  "results": 737,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Header GitHub button points to the code repo"
+ },
+ {
+  "generated_at": "2026-12-20T10:26:57Z",
+  "deployed_at": "2026-12-20T10:32:28Z",
+  "n_rows": 18458,
+  "models": 12,
+  "benchmarks": 67,
+  "results": 804,
+  "added": {
+   "results": 67,
+   "removed": 0,
+   "new_models": [
+    "CONCH"
+   ],
+   "new_benchmarks": [],
+   "by_model": [
+    {
+     "model": "CONCH",
+     "results": 67
+    }
+   ]
+  },
+  "note": "Added CONCH (MahmoodLab) results"
+ },
+ {
+  "generated_at": "2026-12-20T16:58:24Z",
+  "deployed_at": "2026-12-20T17:02:33Z",
+  "n_rows": 25007,
+  "models": 15,
+  "benchmarks": 91,
+  "results": 1364,
+  "added": {
+   "results": 560,
+   "removed": 0,
+   "new_models": [
+    "CONCH v1.5 + CONCH-Z",
+    "EVA02-CLIP-E/14+",
+    "PLIP"
+   ],
+   "new_benchmarks": [
+    "MMBU ZS: BBBC010 C. elegans live/dead",
+    "MMBU ZS: BBBC011 C. elegans fat storage",
+    "MMBU ZS: Blood cell type (BCCD)",
+    "MMBU ZS: Br35H brain tumor",
+    "MMBU ZS: Brightfield vs fluorescence",
+    "MMBU ZS: Cataract / glaucoma / retinal disease",
+    "MMBU ZS: Diabetic retinopathy (Kaggle, preprocessed)",
+    "MMBU ZS: Early pregnancy ultrasound",
+    "MMBU ZS: EndoCV2020 EDD lesions",
+    "MMBU ZS: EndoVis 2018 instrument tip shape",
+    "MMBU ZS: EndoVis 2023 instrument parts",
+    "MMBU ZS: EndoVis 2023 instrument tip shape",
+    "MMBU ZS: Glioblastoma MGMT methylation",
+    "MMBU ZS: HEp-2 staining patterns",
+    "MMBU ZS: HuSHeM sperm head morphology",
+    "MMBU ZS: IDRiD diabetic retinopathy grading",
+    "MMBU ZS: JSIEC fundus diseases",
+    "MMBU ZS: Knee osteoarthritis (KL grade)",
+    "MMBU ZS: MHSMA sperm morphology",
+    "MMBU ZS: MIAS mammographic findings",
+    "MMBU ZS: REFUGE2 glaucoma",
+    "MMBU ZS: Robotic suturing scene elements",
+    "MMBU ZS: Surgical instrument tray",
+    "MMBU ZS: Tuberculosis sputum smear"
+   ],
+   "by_model": [
+    {
+     "model": "PLIP",
+     "results": 91
+    },
+    {
+     "model": "CONCH v1.5 + CONCH-Z",
+     "results": 91
+    },
+    {
+     "model": "EVA02-CLIP-E/14+",
+     "results": 90
+    },
+    {
+     "model": "OpenCLIP ViT-L/14 (CommonPool-XL)",
+     "results": 24
+    },
+    {
+     "model": "CoCa ViT-L/14 (LAION-2B, MSCOCO-ft)",
+     "results": 24
+    },
+    {
+     "model": "PMC-CLIP",
+     "results": 24
+    },
+    {
+     "model": "E-Gemma-BioMed",
+     "results": 24
+    },
+    {
+     "model": "MedSigLIP",
+     "results": 24
+    },
+    {
+     "model": "BMC-CLIP-CF",
+     "results": 24
+    },
+    {
+     "model": "BioLoom (DFN-2B)",
+     "results": 24
+    },
+    {
+     "model": "CONCH",
+     "results": 24
+    },
+    {
+     "model": "BMC-LongCLIP",
+     "results": 24
+    },
+    {
+     "model": "MedPMC-CLIP",
+     "results": 24
+    },
+    {
+     "model": "BiomedCLIP",
+     "results": 24
+    },
+    {
+     "model": "Panel2Patch",
+     "results": 24
+    }
+   ]
+  }
+ },
+ {
+  "generated_at": "2026-12-20T19:55:20Z",
+  "deployed_at": "2026-12-20T19:55:46Z",
+  "n_rows": 25064,
+  "models": 15,
+  "benchmarks": 91,
+  "results": 1365,
+  "added": {
+   "results": 1,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": [
+    {
+     "model": "EVA02-CLIP-E/14+",
+     "results": 1
+    }
+   ]
+  },
+  "note": "Page titles on Zero-shot, Retrieval and Linear probe tabs; parameter counts for all 15 models (adds CONCH, CONCH v1.5, EVA02-CLIP-E/14+, PLIP); organizations shortened to university (lab); distinct colors for every model, new colors for CoCa and CONCH"
+ },
+ {
+  "generated_at": "2026-12-20T19:55:20Z",
+  "deployed_at": "2026-12-20T20:05:53Z",
+  "n_rows": 25064,
+  "models": 15,
+  "benchmarks": 91,
+  "results": 1365,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Results tables: answer options (retrieval: candidates) shown once as a row instead of in every column header"
+ },
+ {
+  "generated_at": "2026-12-20T19:55:20Z",
+  "deployed_at": "2026-12-20T20:18:55Z",
+  "n_rows": 25064,
+  "models": 15,
+  "benchmarks": 91,
+  "results": 1365,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Animated how-it-works diagram on each evaluation tab (zero-shot, retrieval, linear probe), using real gallery examples"
+ },
+ {
+  "generated_at": "2026-12-20T19:55:20Z",
+  "deployed_at": "2026-12-20T20:27:06Z",
+  "n_rows": 25064,
+  "models": 15,
+  "benchmarks": 91,
+  "results": 1365,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Prettier how-it-works animations (travelling particles, encoder shimmer, gradient bars, check badges, clickable stage strip); curated zero-shot example images (no Burgess et al.)"
+ },
+ {
+  "generated_at": "2026-12-20T19:55:20Z",
+  "deployed_at": "2026-12-20T20:31:10Z",
+  "n_rows": 25064,
+  "models": 15,
+  "benchmarks": 91,
+  "results": 1365,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Slower how-it-works animations"
+ },
+ {
+  "generated_at": "2026-12-20T19:55:20Z",
+  "deployed_at": "2026-12-20T20:43:02Z",
+  "n_rows": 25064,
+  "models": 15,
+  "benchmarks": 91,
+  "results": 1365,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "How-it-works diagrams: less top space, smaller text; retrieval diagram shows R@1 only"
+ },
+ {
+  "generated_at": "2026-12-20T19:55:20Z",
+  "deployed_at": "2026-12-20T20:44:21Z",
+  "n_rows": 25064,
+  "models": 15,
+  "benchmarks": 91,
+  "results": 1365,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Linear probe: few-shot learning curve is now the first plot, colored by model"
+ },
+ {
+  "generated_at": "2026-12-20T19:55:20Z",
+  "deployed_at": "2026-12-20T23:19:21Z",
+  "n_rows": 25064,
+  "models": 15,
+  "benchmarks": 91,
+  "results": 1365,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "How-it-works diagrams: arrow-only animation, vertical embeddings, trapezoid encoders"
+ },
+ {
+  "generated_at": "2026-12-20T23:58:37Z",
+  "deployed_at": "2026-12-21T00:02:48Z",
+  "n_rows": 25064,
+  "models": 15,
+  "benchmarks": 91,
+  "results": 1365,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "New Embeddings page: per-model UMAP of zero-shot test images; slimmer encoder diagrams"
+ },
+ {
+  "generated_at": "2026-12-20T23:58:37Z",
+  "deployed_at": "2026-12-21T00:58:17Z",
+  "n_rows": 25064,
+  "models": 15,
+  "benchmarks": 91,
+  "results": 1365,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Redesigned encoder blocks in the how-it-works diagrams"
+ },
+ {
+  "generated_at": "2026-12-20T23:58:37Z",
+  "deployed_at": "2026-12-21T05:10:05Z",
+  "n_rows": 25064,
+  "models": 15,
+  "benchmarks": 91,
+  "results": 1365,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Compact how-it-works diagrams (about 60% of the previous height)"
+ },
+ {
+  "generated_at": "2026-12-20T23:58:37Z",
+  "deployed_at": "2026-12-21T05:54:46Z",
+  "n_rows": 25064,
+  "models": 15,
+  "benchmarks": 91,
+  "results": 1365,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "How-it-works diagrams: trapezoid encoders, no column headings, fixed label collisions"
+ },
+ {
+  "generated_at": "2026-12-20T23:58:37Z",
+  "deployed_at": "2026-12-21T06:10:38Z",
+  "n_rows": 25064,
+  "models": 15,
+  "benchmarks": 91,
+  "results": 1365,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Embeddings: new All datasets map (13,105 images from 57 datasets, one colour per class, details on hover)"
+ },
+ {
+  "generated_at": "2026-12-20T23:58:37Z",
+  "deployed_at": "2026-12-21T06:24:34Z",
+  "n_rows": 25064,
+  "models": 15,
+  "benchmarks": 91,
+  "results": 1365,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "How-it-works diagrams: images in straight rows, removed zero-shot image caption"
+ },
+ {
+  "generated_at": "2026-12-20T23:58:37Z",
+  "deployed_at": "2026-12-21T06:29:44Z",
+  "n_rows": 25064,
+  "models": 15,
+  "benchmarks": 91,
+  "results": 1365,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "How-it-works diagrams: straight arrows into the compare step, softer arrow colour"
+ },
+ {
+  "generated_at": "2026-12-20T23:58:37Z",
+  "deployed_at": "2026-12-21T06:32:59Z",
+  "n_rows": 25064,
+  "models": 15,
+  "benchmarks": 91,
+  "results": 1365,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "How-it-works diagrams: lighter blue arrows"
+ },
+ {
+  "generated_at": "2026-12-20T23:58:37Z",
+  "deployed_at": "2026-12-21T06:37:34Z",
+  "n_rows": 25064,
+  "models": 15,
+  "benchmarks": 91,
+  "results": 1365,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Embeddings: maps ordered by zero-shot accuracy on the images shown"
+ },
+ {
+  "generated_at": "2026-12-20T23:58:37Z",
+  "deployed_at": "2026-12-21T06:52:58Z",
+  "n_rows": 25064,
+  "models": 15,
+  "benchmarks": 91,
+  "results": 1365,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Embeddings: hover thumbnail for every point (redistributable datasets); maps show and are ordered by zero-shot macro-F1"
+ },
+ {
+  "generated_at": "2026-12-21T23:53:14Z",
+  "deployed_at": "2026-12-21T23:58:17Z",
+  "n_rows": 31577,
+  "models": 18,
+  "benchmarks": 97,
+  "results": 1744,
+  "added": {
+   "results": 394,
+   "removed": 15,
+   "new_models": [
+    "BioLoom (DFN-2B) + LLM weight edits",
+    "QuiltNet-B-16",
+    "QuiltNet-B-32"
+   ],
+   "new_benchmarks": [
+    "BACH (breast microscopy)",
+    "BBBC021 (MCF-7 mechanism of action)",
+    "BioMedFlickr v2 (generated descriptions)",
+    "OpenCell (protein localization, uBench)",
+    "RenalCell (RCC tissue, 6 classes)",
+    "SICAPv2 (prostate Gleason)",
+    "SkinCancer (Kriegsmann, 16 classes)"
+   ],
+   "by_model": [
+    {
+     "model": "QuiltNet-B-16",
+     "results": 97
+    },
+    {
+     "model": "QuiltNet-B-32",
+     "results": 97
+    },
+    {
+     "model": "BioLoom (DFN-2B) + LLM weight edits",
+     "results": 97
+    },
+    {
+     "model": "BMC-LongCLIP",
+     "results": 7
+    },
+    {
+     "model": "BMC-CLIP-CF",
+     "results": 7
+    },
+    {
+     "model": "MedSigLIP",
+     "results": 7
+    },
+    {
+     "model": "MedPMC-CLIP",
+     "results": 7
+    },
+    {
+     "model": "OpenCLIP ViT-L/14 (CommonPool-XL)",
+     "results": 7
+    },
+    {
+     "model": "Panel2Patch",
+     "results": 7
+    },
+    {
+     "model": "BioLoom (DFN-2B)",
+     "results": 7
+    },
+    {
+     "model": "PLIP",
+     "results": 7
+    },
+    {
+     "model": "CONCH",
+     "results": 7
+    },
+    {
+     "model": "PMC-CLIP",
+     "results": 7
+    },
+    {
+     "model": "CoCa ViT-L/14 (LAION-2B, MSCOCO-ft)",
+     "results": 7
+    },
+    {
+     "model": "CONCH v1.5 + CONCH-Z",
+     "results": 7
+    },
+    {
+     "model": "BiomedCLIP",
+     "results": 7
+    },
+    {
+     "model": "EVA02-CLIP-E/14+",
+     "results": 6
+    },
+    {
+     "model": "E-Gemma-BioMed",
+     "results": 6
+    }
+   ]
+  },
+  "note": "Renamed to BIOMEDICA ARENA; new histopathology (SICAPv2, BACH, SkinCancer, RenalCell, BreakHis zero-shot) and fluorescence (OpenCell, BBBC021) benchmarks; QuiltNet-B-32/B-16; BioMedFlickr v2 description retrieval; linear-probe significance vs #1; PathMNIST removed (duplicate test set)"
+ },
+ {
+  "generated_at": "2026-12-21T23:53:14Z",
+  "deployed_at": "2026-12-22T00:31:30Z",
+  "n_rows": 31577,
+  "models": 18,
+  "benchmarks": 97,
+  "results": 1744,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Domain filter on every tab: rank models by their mean score within one domain; gallery adds SICAPv2, BACH, SkinCancer, RenalCell and OpenCell zero-shot examples"
+ },
+ {
+  "generated_at": "2026-12-21T23:53:14Z",
+  "deployed_at": "2026-12-22T00:47:17Z",
+  "n_rows": 31577,
+  "models": 18,
+  "benchmarks": 97,
+  "results": 1744,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Model sizes for QuiltNet-B-32 / B-16"
+ },
+ {
+  "generated_at": "2026-12-21T23:53:14Z",
+  "deployed_at": "2026-12-22T01:16:54Z",
+  "n_rows": 31577,
+  "models": 18,
+  "benchmarks": 97,
+  "results": 1744,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Imaging-modality filter on every tab (chest X-ray, CT, MRI, fundus, H&E, fluorescence, electron microscopy, ...), combinable with the domain filter; models re-ranked by their mean score on the selection"
+ },
+ {
+  "generated_at": "2026-12-22T03:41:11Z",
+  "deployed_at": "2026-12-22T03:56:41Z",
+  "n_rows": 35177,
+  "models": 20,
+  "benchmarks": 103,
+  "results": 1965,
+  "added": {
+   "results": 221,
+   "removed": 0,
+   "new_models": [
+    "BioLoom (Scratch)",
+    "OpenCLIP ViT-L/14 (DFN-2B)"
+   ],
+   "new_benchmarks": [
+    "CHAMMI Allen WTC-11 (cell cycle)",
+    "CHAMMI Cell Painting (compound)",
+    "CHAMMI HPA (protein localization)",
+    "CHAMMI HPA (unseen localizations)",
+    "Kylberg virus texture (TEM patches)",
+    "TEM virus (negative-stain EM)"
+   ],
+   "by_model": [
+    {
+     "model": "BioLoom (Scratch)",
+     "results": 59
+    },
+    {
+     "model": "OpenCLIP ViT-L/14 (DFN-2B)",
+     "results": 52
+    },
+    {
+     "model": "E-Gemma-BioMed",
+     "results": 7
+    },
+    {
+     "model": "EVA02-CLIP-E/14+",
+     "results": 7
+    },
+    {
+     "model": "OpenCLIP ViT-L/14 (CommonPool-XL)",
+     "results": 6
+    },
+    {
+     "model": "PMC-CLIP",
+     "results": 6
+    },
+    {
+     "model": "BMC-CLIP-CF",
+     "results": 6
+    },
+    {
+     "model": "Panel2Patch",
+     "results": 6
+    },
+    {
+     "model": "PLIP",
+     "results": 6
+    },
+    {
+     "model": "CONCH",
+     "results": 6
+    },
+    {
+     "model": "QuiltNet-B-32",
+     "results": 6
+    },
+    {
+     "model": "BioLoom (DFN-2B)",
+     "results": 6
+    },
+    {
+     "model": "CoCa ViT-L/14 (LAION-2B, MSCOCO-ft)",
+     "results": 6
+    },
+    {
+     "model": "CONCH v1.5 + CONCH-Z",
+     "results": 6
+    },
+    {
+     "model": "BiomedCLIP",
+     "results": 6
+    },
+    {
+     "model": "MedPMC-CLIP",
+     "results": 6
+    },
+    {
+     "model": "MedSigLIP",
+     "results": 6
+    },
+    {
+     "model": "QuiltNet-B-16",
+     "results": 6
+    },
+    {
+     "model": "BioLoom (DFN-2B) + LLM weight edits",
+     "results": 6
+    },
+    {
+     "model": "BMC-LongCLIP",
+     "results": 6
+    }
+   ]
+  },
+  "note": "Electron microscopy: TEM virus and Kylberg virus texture; fluorescence: CHAMMI (HPA, unseen HPA localizations, Allen WTC-11 cell cycle, Cell Painting); gallery adds TEM virus and CHAMMI; BioLoom (Scratch) and OpenCLIP ViT-L/14 DFN-2B baseline added (runs in progress)"
+ },
+ {
+  "generated_at": "2026-12-22T03:41:11Z",
+  "deployed_at": "2026-12-22T04:42:39Z",
+  "n_rows": 35177,
+  "models": 20,
+  "benchmarks": 103,
+  "results": 1965,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Embeddings: maps for TEM virus, Kylberg virus and CHAMMI"
+ },
+ {
+  "generated_at": "2026-12-22T03:41:11Z",
+  "deployed_at": "2026-12-22T06:01:19Z",
+  "n_rows": 35177,
+  "models": 20,
+  "benchmarks": 103,
+  "results": 1965,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "How it works: diagram pans along on phones"
+ },
+ {
+  "generated_at": "2026-12-22T18:56:09Z",
+  "deployed_at": "2026-12-22T19:02:26Z",
+  "n_rows": 36876,
+  "models": 20,
+  "benchmarks": 104,
+  "results": 2080,
+  "added": {
+   "results": 115,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [
+    "CellMap organelles (FIB-SEM)"
+   ],
+   "by_model": [
+    {
+     "model": "OpenCLIP ViT-L/14 (DFN-2B)",
+     "results": 52
+    },
+    {
+     "model": "BioLoom (Scratch)",
+     "results": 45
+    },
+    {
+     "model": "QuiltNet-B-32",
+     "results": 1
+    },
+    {
+     "model": "BiomedCLIP",
+     "results": 1
+    },
+    {
+     "model": "CoCa ViT-L/14 (LAION-2B, MSCOCO-ft)",
+     "results": 1
+    },
+    {
+     "model": "Panel2Patch",
+     "results": 1
+    },
+    {
+     "model": "BMC-LongCLIP",
+     "results": 1
+    },
+    {
+     "model": "MedSigLIP",
+     "results": 1
+    },
+    {
+     "model": "MedPMC-CLIP",
+     "results": 1
+    },
+    {
+     "model": "OpenCLIP ViT-L/14 (CommonPool-XL)",
+     "results": 1
+    },
+    {
+     "model": "QuiltNet-B-16",
+     "results": 1
+    },
+    {
+     "model": "BioLoom (DFN-2B)",
+     "results": 1
+    },
+    {
+     "model": "CONCH v1.5 + CONCH-Z",
+     "results": 1
+    },
+    {
+     "model": "PMC-CLIP",
+     "results": 1
+    },
+    {
+     "model": "PLIP",
+     "results": 1
+    },
+    {
+     "model": "BioLoom (DFN-2B) + LLM weight edits",
+     "results": 1
+    },
+    {
+     "model": "EVA02-CLIP-E/14+",
+     "results": 1
+    },
+    {
+     "model": "E-Gemma-BioMed",
+     "results": 1
+    },
+    {
+     "model": "BMC-CLIP-CF",
+     "results": 1
+    },
+    {
+     "model": "CONCH",
+     "results": 1
+    }
+   ]
+  }
+ },
+ {
+  "generated_at": "2026-12-22T18:56:09Z",
+  "deployed_at": "2026-12-23T07:54:15Z",
+  "n_rows": 36876,
+  "models": 20,
+  "benchmarks": 104,
+  "results": 2080,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "New Modality gap tab: distance between image and caption embeddings for every model on six paired datasets, with UMAP and SVD maps"
+ },
+ {
+  "generated_at": "2026-12-22T18:56:09Z",
+  "deployed_at": "2026-12-23T08:32:00Z",
+  "n_rows": 36876,
+  "models": 20,
+  "benchmarks": 104,
+  "results": 2080,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Modality gap: now covers 100 datasets, models ordered by zero-shot F1, new plot of gap against zero-shot F1 (no significant correlation), maps shown before the table"
+ },
+ {
+  "generated_at": "2026-12-22T18:56:09Z",
+  "deployed_at": "2026-12-23T17:56:35Z",
+  "n_rows": 36876,
+  "models": 20,
+  "benchmarks": 104,
+  "results": 2080,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "New Robustness tab: calibration, image perturbations, cross-hospital generalization and patient subgroups, shown for each model."
+ },
+ {
+  "generated_at": "2026-12-22T18:56:09Z",
+  "deployed_at": "2026-12-23T18:59:01Z",
+  "n_rows": 36876,
+  "models": 20,
+  "benchmarks": 104,
+  "results": 2080,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Robustness: image-perturbation metrics are now normalized by clean performance (retained skill, correct predictions lost), so weak models no longer look robust."
+ },
+ {
+  "generated_at": "2026-12-22T18:56:09Z",
+  "deployed_at": "2026-12-23T20:01:24Z",
+  "n_rows": 36876,
+  "models": 20,
+  "benchmarks": 104,
+  "results": 2080,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Robustness: cross-hospital generalization in histopathology, dermoscopy, fundus photography and breast ultrasound; perturbation terminology."
+ },
+ {
+  "generated_at": "2026-12-22T18:56:09Z",
+  "deployed_at": "2026-12-23T20:18:37Z",
+  "n_rows": 36876,
+  "models": 20,
+  "benchmarks": 104,
+  "results": 2080,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Cross-hospital results are now shown as the change in AUROC from a probe trained at the same hospital, on one shared scale with 95% intervals. Learning curves are labeled at the line ends, and models near chance are marked in the perturbation charts."
+ },
+ {
+  "generated_at": "2026-12-22T18:56:09Z",
+  "deployed_at": "2026-12-23T20:36:14Z",
+  "n_rows": 36876,
+  "models": 20,
+  "benchmarks": 104,
+  "results": 2080,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "New section on the Robustness page: sensitivity to prompt wording (26 tasks, ten generic templates, all models). \u201cRetained skill\u201d under image perturbations is now called \u201cRetained AUROC\u201d."
+ },
+ {
+  "generated_at": "2026-12-23T23:08:11Z",
+  "deployed_at": "2026-12-23T23:35:22Z",
+  "n_rows": 38693,
+  "models": 20,
+  "benchmarks": 104,
+  "results": 2080,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Correction. PMC-CLIP: our adapter used the wrong tokenizer vocabulary and pooling, so its zero-shot and retrieval scores were wrong; all were rerun (zero-shot F1 0.115 to 0.266). Image perturbations: AUROC is now computed from class probabilities, which changes retained AUROC for every model. Breast ultrasound: near-duplicate images are kept in the same fold."
+ },
+ {
+  "generated_at": "2026-12-24T02:52:28Z",
+  "deployed_at": "2026-12-24T02:58:38Z",
+  "n_rows": 38693,
+  "models": 20,
+  "benchmarks": 104,
+  "results": 2080,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Retrieval average: BioMedFlickr was included twice (two releases of the same pairs) and is now counted once, so mean Recall@1 covers 18 tasks instead of 20. All means rise slightly; E-Gemma-BioMed moves from fourth to second, level with the two BioLoom variants behind it. Per-task results are unchanged."
+ },
+ {
+  "generated_at": "2026-12-24T02:52:28Z",
+  "deployed_at": "2026-12-24T08:15:20Z",
+  "n_rows": 38693,
+  "models": 20,
+  "benchmarks": 104,
+  "results": 2080,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Calibration plots: added 95% confidence bands, an explanation of temperature scaling, and the multiplier used before (100) and after scaling for each model. Existing values are unchanged."
+ },
+ {
+  "generated_at": "2026-12-24T02:52:28Z",
+  "deployed_at": "2026-12-24T08:53:10Z",
+  "n_rows": 38693,
+  "models": 20,
+  "benchmarks": 104,
+  "results": 2080,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Layout: explanatory text now uses the full width of the page."
+ },
+ {
+  "generated_at": "2026-12-24T02:52:28Z",
+  "deployed_at": "2026-12-24T23:46:55Z",
+  "n_rows": 38693,
+  "models": 20,
+  "benchmarks": 104,
+  "results": 2080,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "New Findings page: what biomedical training improves, what limits zero-shot accuracy, how stable rankings are, and calibration with few labels."
+ },
+ {
+  "generated_at": "2026-12-24T02:52:28Z",
+  "deployed_at": "2026-12-25T00:22:22Z",
+  "n_rows": 38693,
+  "models": 20,
+  "benchmarks": 104,
+  "results": 2080,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Findings: three pathology models compared with their base models; zero-shot and linear probing on the same scale; captions with their diagnosis"
+ },
+ {
+  "generated_at": "2026-12-24T02:52:28Z",
+  "deployed_at": "2026-12-25T01:05:47Z",
+  "n_rows": 38693,
+  "models": 20,
+  "benchmarks": 104,
+  "results": 2080,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Findings: new section on biomedical training and labeled images; corrected statement on pathology models"
+ },
+ {
+  "generated_at": "2026-12-24T02:52:28Z",
+  "deployed_at": "2026-12-25T01:37:14Z",
+  "n_rows": 38693,
+  "models": 20,
+  "benchmarks": 104,
+  "results": 2080,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Findings: transfer of image class means between hospitals, role of the modality gap, gain by origin of datasets"
+ },
+ {
+  "generated_at": "2026-12-24T02:52:28Z",
+  "deployed_at": "2026-12-25T01:59:31Z",
+  "n_rows": 38693,
+  "models": 20,
+  "benchmarks": 104,
+  "results": 2080,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Findings: transfer to other sources and description of the control"
+ },
+ {
+  "generated_at": "2026-12-24T02:52:28Z",
+  "deployed_at": "2026-12-25T02:12:37Z",
+  "n_rows": 38693,
+  "models": 20,
+  "benchmarks": 104,
+  "results": 2080,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Findings: gain on datasets from other sources"
+ },
+ {
+  "generated_at": "2026-12-24T02:52:28Z",
+  "deployed_at": "2026-12-25T02:33:38Z",
+  "n_rows": 38693,
+  "models": 20,
+  "benchmarks": 104,
+  "results": 2080,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Findings as last item"
+ },
+ {
+  "generated_at": "2026-12-25T05:24:30Z",
+  "deployed_at": "2026-12-25T05:25:09Z",
+  "n_rows": 40370,
+  "models": 21,
+  "benchmarks": 104,
+  "results": 2182,
+  "added": {
+   "results": 102,
+   "removed": 0,
+   "new_models": [
+    "E-Gemma"
+   ],
+   "new_benchmarks": [],
+   "by_model": [
+    {
+     "model": "E-Gemma",
+     "results": 102
+    }
+   ]
+  },
+  "note": "Add E-Gemma"
+ },
+ {
+  "generated_at": "2026-12-25T05:24:30Z",
+  "deployed_at": "2026-12-25T07:35:38Z",
+  "n_rows": 40370,
+  "models": 21,
+  "benchmarks": 104,
+  "results": 2182,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Rename two models: E-Gemma-BioMed (EmbeddingGemma for Biomedicine) and E-Gemma (EmbeddingGemma 2)"
+ },
+ {
+  "generated_at": "2026-12-25T05:24:30Z",
+  "deployed_at": "2026-12-25T07:50:16Z",
+  "n_rows": 40370,
+  "models": 21,
+  "benchmarks": 104,
+  "results": 2182,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Linear fit and R in the modality gap plot; example images in 2 x 2 windows with at most four classes per task; less white space in Findings"
+ },
+ {
+  "generated_at": "2026-12-25T05:24:30Z",
+  "deployed_at": "2026-12-25T17:25:00Z",
+  "n_rows": 40370,
+  "models": 21,
+  "benchmarks": 104,
+  "results": 2182,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Model colors: CONCH is now pink and CONCH v1.5 purple, as in H&E staining; BMC-CLIP-CF is now olive. Findings: 'before/after temperature scaling' written out"
+ },
+ {
+  "generated_at": "2026-12-25T05:24:30Z",
+  "deployed_at": "2026-12-25T17:56:50Z",
+  "n_rows": 40370,
+  "models": 21,
+  "benchmarks": 104,
+  "results": 2182,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Regression plots (modality gap, text-image alignment) now show only R squared and the p value"
+ },
+ {
+  "generated_at": "2026-12-25T05:24:30Z",
+  "deployed_at": "2026-12-26T04:44:46Z",
+  "n_rows": 40370,
+  "models": 21,
+  "benchmarks": 104,
+  "results": 2182,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "New page: Grad-ECLIP attention maps of every model on the same images. Corrected the prompt correlation and the p value of the image perturbation test on the Robustness page."
+ },
+ {
+  "generated_at": "2026-12-26T07:15:51Z",
+  "deployed_at": "2026-12-26T07:17:55Z",
+  "n_rows": 40529,
+  "models": 21,
+  "benchmarks": 104,
+  "results": 2184,
+  "added": {
+   "results": 2,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": [
+    {
+     "model": "E-Gemma",
+     "results": 2
+    }
+   ]
+  },
+  "note": "E-Gemma is now complete: CheXpert and MIMIC-CXR results added, so it has retrieval and linear-probe averages. All its results come from one new run in the checkpoint's bfloat16 precision, as for E-Gemma-BioMed. Scores of the other models are unchanged; mean ranks are recomputed. Model colors match the paper again."
+ },
+ {
+  "generated_at": "2026-12-26T07:15:51Z",
+  "deployed_at": "2026-12-26T07:53:47Z",
+  "n_rows": 40529,
+  "models": 21,
+  "benchmarks": 104,
+  "results": 2184,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "E-Gemma: paired significance tests against every other model, on the Compare and Linear probe pages. The Holm correction of the average scores now covers 21 models; no other model's result changes from significant to not significant or back."
+ },
+ {
+  "generated_at": "2026-12-26T07:15:51Z",
+  "deployed_at": "2026-12-26T08:08:44Z",
+  "n_rows": 40529,
+  "models": 21,
+  "benchmarks": 104,
+  "results": 2184,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "The page with the Grad-ECLIP maps has a new name. Old links still work."
+ },
+ {
+  "generated_at": "2026-12-26T07:15:51Z",
+  "deployed_at": "2026-12-26T08:13:37Z",
+  "n_rows": 40529,
+  "models": 21,
+  "benchmarks": 104,
+  "results": 2184,
+  "added": {
+   "results": 0,
+   "removed": 0,
+   "new_models": [],
+   "new_benchmarks": [],
+   "by_model": []
+  },
+  "note": "Simpler menu: the analysis pages are grouped under Analysis, in smaller letters. Narrower side margins. The page with the Grad-ECLIP maps is now called Attention maps. Old links still work."
+ }
+]

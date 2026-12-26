@@ -1,0 +1,83 @@
+name: Submit a task
+description: Propose a benchmark task whose data is hosted on the Hugging Face Hub.
+title: "[Task] <dataset name>"
+labels: [task-submission]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please read the [task submission guidelines](https://alejandro-lozano-dev.github.io/bmeval-results/#/submit) first.
+        The data must live in a Hugging Face dataset repo as Parquet files.
+  - type: input
+    id: repo
+    attributes:
+      label: Hugging Face dataset repo
+      placeholder: org/dataset-name
+    validations: {required: true}
+  - type: input
+    id: revision
+    attributes:
+      label: Commit to evaluate
+      description: The 40-character commit hash on the Hub. We pin it; a new version of the data needs a new commit.
+    validations: {required: true}
+  - type: checkboxes
+    id: types
+    attributes:
+      label: Evaluation type(s)
+      options:
+        - label: Zero-shot classification (image vs. class prompts)
+        - label: Cross-modal retrieval (image-to-text / text-to-image)
+        - label: Linear probe (needs a train split)
+  - type: textarea
+    id: layout
+    attributes:
+      label: Files and columns
+      description: Parquet file pattern per split and the column names for image, label or caption, and id.
+      placeholder: |
+        test:  data/test-*.parquet
+        train: data/train-*.parquet
+        image column: image   label column: label   id column: image_id
+    validations: {required: true}
+  - type: textarea
+    id: classes
+    attributes:
+      label: Classes and label type
+      description: Class names in label order, and whether labels are binary, multiclass or multilabel. Skip for pure retrieval.
+  - type: textarea
+    id: prompts
+    attributes:
+      label: Zero-shot prompts (if applicable)
+      description: The prompt template(s) used to turn class names into text, e.g. "a histopathology image of {}".
+  - type: textarea
+    id: relevance
+    attributes:
+      label: Retrieval relevance (if applicable)
+      description: What counts as a correct match, e.g. the paired caption, or any identical caption.
+  - type: input
+    id: metric
+    attributes:
+      label: Primary metric
+      placeholder: e.g. balanced accuracy, AUROC, Recall@1
+    validations: {required: true}
+  - type: textarea
+    id: card
+    attributes:
+      label: Source, size and splits
+      description: Where the data comes from, how it was split (patient-level?), number of examples per split and per class, and the citation.
+    validations: {required: true}
+  - type: input
+    id: license
+    attributes:
+      label: License
+    validations: {required: true}
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmations
+      options:
+        - label: The data is de-identified and contains no protected health information.
+          required: true
+        - label: The license allows evaluating models on it and publishing the results.
+          required: true
+        - label: Splits are fixed and do not overlap (no duplicate images or patients across splits).
+          required: true

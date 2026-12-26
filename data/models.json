@@ -1,0 +1,861 @@
+[
+ {
+  "id": "bioloom-dfn2b-llmedit",
+  "name": "BioLoom (DFN-2B) + LLM weight edits",
+  "family": "bioloom",
+  "adapter": "open_clip",
+  "source": {
+   "type": "hf_hub",
+   "repo": "ChartFoundation/BioLoom-models",
+   "revision": "5da1e882136d30777e33a039da75550b4da58e44",
+   "subfolder": "Main/DFN-2B",
+   "filename": null,
+   "arch": null,
+   "tag": null,
+   "path": null
+  },
+  "modalities": [
+   "image",
+   "text"
+  ],
+  "description": "Experimental. BioLoom (DFN-2B) with its final projections edited directly by an LLM agent (Claude), following \"LLMs can edit the weights of CLIP models\" (arXiv:2611.21885): rank-1 and centring edits chosen on a practice half of the zero-shot test images and kept only when a held-out half improved. Image edit folded into the vision head projection; text edit added as a 768x768 linear projection (BioLoom's text tower has none). No gradient training. Because the edits were chosen on test images of the zero-shot tasks, its zero-shot scores are not comparable to other models'.",
+  "paper": "https://arxiv.org/abs/2611.21885",
+  "license": "unknown (see model card)",
+  "params": {
+   "weight_edit": "results/weight_edits/bioloom-dfn2b-llmedit.npz"
+  },
+  "tags": [
+   "clip",
+   "vit-l-14",
+   "modernbert",
+   "long-context",
+   "experimental",
+   "weight-edit"
+  ],
+  "status": "ready",
+  "status_reason": "",
+  "python_env": null,
+  "metadata": {
+   "organization": "Stanford (Yeung-Levy lab) et al. + LLM edits",
+   "year": 2026,
+   "year_source": "base model BioLoom, arXiv:2611.33151 (Nov 2026)",
+   "n_params": 454751489
+  }
+ },
+ {
+  "id": "bioloom-dfn2b",
+  "name": "BioLoom (DFN-2B)",
+  "family": "bioloom",
+  "adapter": "open_clip",
+  "source": {
+   "type": "hf_hub",
+   "repo": "ChartFoundation/BioLoom-models",
+   "revision": "5da1e882136d30777e33a039da75550b4da58e44",
+   "subfolder": "Main/DFN-2B",
+   "filename": null,
+   "arch": null,
+   "tag": null,
+   "path": null
+  },
+  "modalities": [
+   "image",
+   "text"
+  ],
+  "description": "ViT-L/14 (DFN-2B init) + BioClinical-ModernBERT text tower (512 tokens, mean pooling); \"Main/DFN-2B\" checkpoint (sha256 44c00c87\u2026).",
+  "paper": "https://arxiv.org/abs/2611.33151",
+  "license": "unknown (see model card)",
+  "params": {},
+  "tags": [
+   "clip",
+   "vit-l-14",
+   "modernbert",
+   "long-context"
+  ],
+  "status": "ready",
+  "status_reason": "",
+  "python_env": null,
+  "metadata": {
+   "organization": "Stanford (Yeung-Levy lab) et al.",
+   "year": 2026,
+   "year_source": "BioLoom, arXiv:2611.33151 (Nov 2026)",
+   "n_params": 454160129
+  }
+ },
+ {
+  "id": "bioloom-scratch",
+  "name": "BioLoom (Scratch)",
+  "family": "bioloom",
+  "adapter": "open_clip",
+  "source": {
+   "type": "hf_hub",
+   "repo": "ChartFoundation/BioLoom-models",
+   "revision": "5da1e882136d30777e33a039da75550b4da58e44",
+   "subfolder": "Main/Scratch",
+   "filename": null,
+   "arch": null,
+   "tag": null,
+   "path": null
+  },
+  "modalities": [
+   "image",
+   "text"
+  ],
+  "description": "ViT-L/14 + BioClinical-ModernBERT text tower (512 tokens, mean pooling), same architecture as BioLoom (DFN-2B) but trained from scratch instead of from the DFN-2B image initialization; \"Main/Scratch\" checkpoint (sha256 c3305004\u2026). Paper reference point for the effect of initialization (Table 5).",
+  "paper": "https://arxiv.org/abs/2611.33151",
+  "license": "unknown (see model card)",
+  "params": {},
+  "tags": [
+   "clip",
+   "vit-l-14",
+   "modernbert",
+   "long-context"
+  ],
+  "status": "ready",
+  "status_reason": "",
+  "python_env": null,
+  "metadata": {
+   "organization": "Stanford (Yeung-Levy lab) et al.",
+   "year": 2026,
+   "year_source": "BioLoom, arXiv:2611.33151 (Nov 2026)",
+   "n_params": 454160129
+  }
+ },
+ {
+  "id": "biomedclip",
+  "name": "BiomedCLIP",
+  "family": "biomedclip",
+  "adapter": "open_clip",
+  "source": {
+   "type": "hf_hub",
+   "repo": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+   "revision": "9f341de24bfb00180f1b847274256e9b65a3a32e",
+   "subfolder": null,
+   "filename": null,
+   "arch": null,
+   "tag": null,
+   "path": null
+  },
+  "modalities": [
+   "image",
+   "text"
+  ],
+  "description": "ViT-B/16 + PubMedBERT (256 tokens) trained on PMC-15M.",
+  "paper": "https://arxiv.org/abs/2303.00915",
+  "license": "MIT",
+  "params": {},
+  "tags": [
+   "clip",
+   "vit-b-16",
+   "pubmedbert"
+  ],
+  "status": "ready",
+  "status_reason": "",
+  "python_env": null,
+  "metadata": {
+   "organization": "Microsoft Research",
+   "year": 2023,
+   "year_source": "arXiv:2303.00915 (Mar 2023)",
+   "n_params": 195902721
+  }
+ },
+ {
+  "id": "bmc-clip-cf",
+  "name": "BMC-CLIP-CF",
+  "family": "bmc-clip",
+  "adapter": "open_clip",
+  "source": {
+   "type": "hf_hub",
+   "repo": "BIOMEDICA/BMC_CLIP_CF",
+   "revision": "c882d526f3d5cb9073035435dd66f6a374ca6515",
+   "subfolder": null,
+   "filename": "BMC_CLIP_CF.pt",
+   "arch": "ViT-L-14",
+   "tag": null,
+   "path": null
+  },
+  "modalities": [
+   "image",
+   "text"
+  ],
+  "description": "OpenCLIP ViT-L/14 (CommonPool-XL init) continually pretrained on BIOMEDICA (training-checkpoint format, epoch 36).",
+  "paper": "https://arxiv.org/abs/2501.07171",
+  "license": "MIT",
+  "params": {
+   "strict": false
+  },
+  "tags": [
+   "clip",
+   "vit-l-14",
+   "biomedica"
+  ],
+  "status": "ready",
+  "status_reason": "",
+  "python_env": null,
+  "metadata": {
+   "organization": "Stanford (Yeung-Levy lab)",
+   "year": 2025,
+   "year_source": "BIOMEDICA, arXiv:2501.07171 (Jan 2025)",
+   "n_params": 427616513
+  }
+ },
+ {
+  "id": "bmc-longclip",
+  "name": "BMC-LongCLIP",
+  "family": "bmc-clip",
+  "adapter": "open_clip",
+  "source": {
+   "type": "hf_hub",
+   "repo": "BIOMEDICA/BMC-LongCLIP",
+   "revision": "d7ecd8cdf0af53a17ccfb5eb02673dfa9b4bc464",
+   "subfolder": null,
+   "filename": "BMC-LongCLIP.pt",
+   "arch": "bmc-longclip",
+   "tag": null,
+   "path": null
+  },
+  "modalities": [
+   "image",
+   "text"
+  ],
+  "description": "Long-context (512-token) BIOMEDICA CLIP trained on BIOMEDICA-LongCAP.",
+  "paper": "https://arxiv.org/abs/2510.03978",
+  "license": "MIT",
+  "params": {
+   "cfg_overrides": {
+    "embed_dim": 768,
+    "vision_cfg": {
+     "timm_model_name": "vit_large_patch14_clip_224",
+     "timm_pool": "",
+     "timm_proj": "linear",
+     "image_size": 224
+    },
+    "text_cfg": {
+     "hf_model_name": "thomas-sounack/BioClinical-ModernBERT-base",
+     "hf_tokenizer_name": "thomas-sounack/BioClinical-ModernBERT-base",
+     "hf_pooler_type": "mean_pooler",
+     "hf_proj_type": "mlp",
+     "context_length": 512
+    }
+   }
+  },
+  "tags": [
+   "clip",
+   "vit-l-14",
+   "modernbert",
+   "long-context",
+   "biomedica"
+  ],
+  "status": "ready",
+  "status_reason": "",
+  "python_env": null,
+  "metadata": {
+   "organization": "Stanford (Yeung-Levy lab)",
+   "year": 2025,
+   "year_source": "arXiv:2510.03978 (Oct 2025)",
+   "n_params": 454160129
+  }
+ },
+ {
+  "id": "coca-vit-l-14",
+  "name": "CoCa ViT-L/14 (LAION-2B, MSCOCO-ft)",
+  "family": "coca",
+  "adapter": "open_clip",
+  "source": {
+   "type": "open_clip_pretrained",
+   "repo": null,
+   "revision": null,
+   "subfolder": null,
+   "filename": null,
+   "arch": "coca_ViT-L-14",
+   "tag": "mscoco_finetuned_laion2b_s13b_b90k",
+   "path": null
+  },
+  "modalities": [
+   "image",
+   "text"
+  ],
+  "description": "General-domain CoCa baseline. CoCa* in the evaluation plan: add biomedical CoCa checkpoints as separate entries (same adapter, different source).",
+  "paper": "https://arxiv.org/abs/2205.01917",
+  "license": "MIT",
+  "params": {},
+  "tags": [
+   "coca",
+   "vit-l-14",
+   "general-domain"
+  ],
+  "status": "ready",
+  "status_reason": "",
+  "python_env": null,
+  "metadata": {
+   "organization": "LAION / OpenCLIP",
+   "year": 2023,
+   "year_source": "laion/CoCa-ViT-L-14-laion2B-s13B-b90k release (Feb 2023); CoCa method: Google, 2022",
+   "n_params": 638450177
+  }
+ },
+ {
+  "id": "conch-v15-z",
+  "name": "CONCH v1.5 + CONCH-Z",
+  "family": "conch",
+  "adapter": "conch_z",
+  "source": {
+   "type": "hf_hub",
+   "repo": "MahmoodLab/CONCH-Z",
+   "revision": "60211fced9c25a014494e248eedb6a6be80109f7",
+   "subfolder": null,
+   "filename": null,
+   "arch": null,
+   "tag": null,
+   "path": null
+  },
+  "modalities": [
+   "image",
+   "text"
+  ],
+  "description": "CONCH v1.5 vision encoder (ViT-L/16, 448 px) with its contrastive projection, paired with the CONCH-Z text encoder (Mahmood lab); transformers remote code from the model repo.",
+  "paper": "https://arxiv.org/abs/2610.17233",
+  "license": "CC-BY-NC-ND 4.0 (gated; academic, non-commercial use)",
+  "params": {},
+  "tags": [
+   "conch",
+   "vit-l-16",
+   "pathology"
+  ],
+  "status": "ready",
+  "status_reason": "",
+  "python_env": null,
+  "metadata": {
+   "organization": "Harvard (Mahmood lab)",
+   "year": 2026,
+   "year_source": "CONCH-Z, arXiv:2610.17233 (NeurIPS 2026)",
+   "n_params": 417627393
+  }
+ },
+ {
+  "id": "conch",
+  "name": "CONCH",
+  "family": "conch",
+  "adapter": "conch",
+  "source": {
+   "type": "hf_hub",
+   "repo": "MahmoodLab/CONCH",
+   "revision": "f9ca9f877171a28ade80228fb195ac5d79003357",
+   "subfolder": null,
+   "filename": "pytorch_model.bin",
+   "arch": null,
+   "tag": null,
+   "path": null
+  },
+  "modalities": [
+   "image",
+   "text"
+  ],
+  "description": "Pathology vision-language model: CoCa-style ViT-B/16 (448 px) + 12-layer text transformer, trained on 1.17M histopathology image-caption pairs (Mahmood lab).",
+  "paper": "https://arxiv.org/abs/2307.12914",
+  "license": "CC-BY-NC-ND 4.0 (gated; academic, non-commercial use)",
+  "params": {
+   "model_cfg": "conch_ViT-B-16"
+  },
+  "tags": [
+   "coca",
+   "vit-b-16",
+   "pathology"
+  ],
+  "status": "ready",
+  "status_reason": "",
+  "python_env": null,
+  "metadata": {
+   "organization": "Harvard (Mahmood lab)",
+   "year": 2024,
+   "year_source": "Lu et al., Nature Medicine 2024 (arXiv:2307.12914, Jul 2023)",
+   "n_params": 395232769
+  }
+ },
+ {
+  "id": "embeddinggemma-biomed",
+  "name": "E-Gemma-BioMed",
+  "family": "embeddinggemma",
+  "adapter": "sentence_transformers",
+  "source": {
+   "type": "hf_hub",
+   "repo": "google/embeddinggemma-biomed",
+   "revision": "a25d1dc4e8aa30d1c18f0dec5562e8fdeb08ef56",
+   "subfolder": null,
+   "filename": null,
+   "arch": null,
+   "tag": null,
+   "path": null
+  },
+  "modalities": [
+   "image",
+   "text"
+  ],
+  "description": "Multimodal (text + 2D medical images) embedding model built on E-Gemma (HAI-DEF); 768-d unified space, asymmetric task prompts.",
+  "paper": null,
+  "license": "Health AI Developer Foundations terms",
+  "params": {
+   "query_prompt_name": "SearchQuery",
+   "document_prompt_name": "Document",
+   "config_kwargs": {
+    "audio_config": null
+   }
+  },
+  "tags": [
+   "embeddinggemma",
+   "multimodal",
+   "text-embedding"
+  ],
+  "status": "ready",
+  "status_reason": "",
+  "python_env": ".venv-gemma",
+  "metadata": {
+   "trained_on": [
+    "pcam",
+    "bioloom-patchcamelyon",
+    "nct-crc",
+    "bioloom-kather-et-al-2018-val7k",
+    "scin"
+   ],
+   "organization": "Google",
+   "year": 2026,
+   "year_source": "google/embeddinggemma-biomed release (Nov 2026)",
+   "n_params": 438760448,
+   "training_data_overlap": "Model card lists PCam/CAMELYON, NCT-CRC-HE-100K, EyePACS and SCIN among training sources; results on those benchmarks are not zero-shot/held-out for this model."
+  }
+ },
+ {
+  "id": "eva02-clip-e-14-plus",
+  "name": "EVA02-CLIP-E/14+",
+  "family": "eva-clip",
+  "adapter": "open_clip",
+  "source": {
+   "type": "open_clip_pretrained",
+   "repo": null,
+   "revision": null,
+   "subfolder": null,
+   "filename": null,
+   "arch": "EVA02-E-14-plus",
+   "tag": "laion2b_s9b_b144k",
+   "path": null
+  },
+  "modalities": [
+   "image",
+   "text"
+  ],
+  "description": "General-domain EVA-CLIP baseline (BAAI): EVA02-E/14+ image tower (224 px) + large text tower, trained on LAION-2B (9B samples seen); the largest EVA-CLIP release available in OpenCLIP.",
+  "paper": "https://arxiv.org/abs/2303.15389",
+  "license": "MIT",
+  "params": {},
+  "tags": [
+   "clip",
+   "eva02",
+   "vit-e-14",
+   "general-domain"
+  ],
+  "status": "ready",
+  "status_reason": "",
+  "python_env": null,
+  "metadata": {
+   "organization": "BAAI",
+   "year": 2023,
+   "year_source": "EVA-CLIP, arXiv:2303.15389 (Mar 2023)",
+   "n_params": 5044889089
+  }
+ },
+ {
+  "id": "medpmc-clip",
+  "name": "MedPMC-CLIP",
+  "family": "medpmc-clip",
+  "adapter": "open_clip",
+  "source": {
+   "type": "hf_hub",
+   "repo": "Yale-BIDS-Chen/medpmc-clip-l-14_jun24_v1",
+   "revision": "0999aff8bc913381b2e61b1aef4bc59d1b648e6a",
+   "subfolder": null,
+   "filename": "open_clip_model.safetensors",
+   "arch": "ViT-L-14",
+   "tag": null,
+   "path": null
+  },
+  "modalities": [
+   "image",
+   "text"
+  ],
+  "description": "OpenCLIP ViT-L/14 trained on the MedPMC corpus (Yale BIDS, jun24_v1 release).",
+  "paper": "https://arxiv.org/abs/2607.07673",
+  "license": "unknown (see model card)",
+  "params": {},
+  "tags": [
+   "clip",
+   "vit-l-14"
+  ],
+  "status": "ready",
+  "status_reason": "",
+  "python_env": null,
+  "metadata": {
+   "organization": "Yale (Chen lab)",
+   "year": 2026,
+   "year_source": "MedPMC-CLIP paper, arXiv:2607.07673 (Jul 2026)",
+   "n_params": 427616513
+  }
+ },
+ {
+  "id": "medsiglip-448",
+  "name": "MedSigLIP",
+  "family": "medsiglip",
+  "adapter": "hf_dual_encoder",
+  "source": {
+   "type": "hf_hub",
+   "repo": "google/medsiglip-448",
+   "revision": "9cea28a1a1195f665105faa6e8544c112fd960a4",
+   "subfolder": null,
+   "filename": null,
+   "arch": null,
+   "tag": null,
+   "path": null
+  },
+  "modalities": [
+   "image",
+   "text"
+  ],
+  "description": "SigLIP-400M vision + text encoders adapted to medical data (HAI-DEF), 448 px.",
+  "paper": "https://arxiv.org/abs/2507.05201",
+  "license": "Health AI Developer Foundations terms",
+  "params": {
+   "max_length": 64,
+   "padding": "max_length"
+  },
+  "tags": [
+   "siglip",
+   "so400m"
+  ],
+  "status": "ready",
+  "status_reason": "",
+  "python_env": null,
+  "metadata": {
+   "organization": "Google",
+   "year": 2025,
+   "year_source": "MedGemma Technical Report, arXiv:2507.05201 (Jul 2025)",
+   "n_params": 878300338,
+   "training_data_overlap": "Trained on medical data that may include public CXR, derm, path and fundus sets."
+  }
+ },
+ {
+  "id": "openclip-vit-l-14-commonpool",
+  "name": "OpenCLIP ViT-L/14 (CommonPool-XL)",
+  "family": "openclip",
+  "adapter": "open_clip",
+  "source": {
+   "type": "open_clip_pretrained",
+   "repo": null,
+   "revision": null,
+   "subfolder": null,
+   "filename": null,
+   "arch": "ViT-L-14",
+   "tag": "commonpool_xl_clip_s13b_b90k",
+   "path": null
+  },
+  "modalities": [
+   "image",
+   "text"
+  ],
+  "description": "General-domain OpenCLIP baseline and the initialisation of BMC-CLIP. OpenCLIP* in the evaluation plan: add further checkpoints as separate entries.",
+  "paper": "https://arxiv.org/abs/2304.14108",
+  "license": "MIT",
+  "params": {},
+  "tags": [
+   "clip",
+   "vit-l-14",
+   "general-domain"
+  ],
+  "status": "ready",
+  "status_reason": "",
+  "python_env": null,
+  "metadata": {
+   "organization": "DataComp (UW, LAION et al.)",
+   "year": 2023,
+   "year_source": "DataComp, arXiv:2304.14108 (Apr 2023)",
+   "n_params": 427616513
+  }
+ },
+ {
+  "id": "openclip-vit-l-14-dfn2b",
+  "name": "OpenCLIP ViT-L/14 (DFN-2B)",
+  "family": "openclip",
+  "adapter": "open_clip",
+  "source": {
+   "type": "open_clip_pretrained",
+   "repo": null,
+   "revision": null,
+   "subfolder": null,
+   "filename": null,
+   "arch": "ViT-L-14",
+   "tag": "dfn2b_s39b",
+   "path": null
+  },
+  "modalities": [
+   "image",
+   "text"
+  ],
+  "description": "General-domain CLIP from Apple's Data Filtering Networks: ViT-L/14 trained on DFN-2B for 39B samples (apple/DFN2B-CLIP-ViT-L-14-39B). Its image tower is the exact initialisation of BioLoom (DFN-2B) (timm vit_large_patch14_clip_224.dfn2b_s39b), so this is the baseline that shows what BioLoom's biomedical training added. Note: BioLoom replaces the text tower (BioClinical-ModernBERT), so only the image side shares weights.",
+  "paper": "https://arxiv.org/abs/2309.17425",
+  "license": "Apple Sample Code License (see model card)",
+  "params": {},
+  "tags": [
+   "clip",
+   "vit-l-14",
+   "general-domain"
+  ],
+  "status": "ready",
+  "status_reason": "",
+  "python_env": null,
+  "metadata": {
+   "organization": "Apple",
+   "year": 2023,
+   "year_source": "Fang et al., Data Filtering Networks, arXiv:2309.17425 (Sep 2023)",
+   "n_params": 427616513
+  }
+ },
+ {
+  "id": "panel2patch",
+  "name": "Panel2Patch",
+  "family": "bmc-clip",
+  "adapter": "open_clip",
+  "source": {
+   "type": "hf_hub",
+   "repo": "KKYYKK/Panel2Patch",
+   "revision": "d3b69a3b96d0e0b084b4b128cc251e1b079bf415",
+   "subfolder": null,
+   "filename": "panel2patch.pt",
+   "arch": "ViT-L-14",
+   "tag": null,
+   "path": null
+  },
+  "modalities": [
+   "image",
+   "text"
+  ],
+  "description": "ViT-L/14 initialised from BMC-CLIP, zoom-in pretraining on figure / panel / region supervision (paper Table 3 \"Ours\", epoch 3).",
+  "paper": "https://arxiv.org/abs/2512.02566",
+  "license": "MIT",
+  "params": {
+   "strict": false
+  },
+  "tags": [
+   "clip",
+   "vit-l-14"
+  ],
+  "status": "ready",
+  "status_reason": "",
+  "python_env": null,
+  "metadata": {
+   "organization": "Stanford (Yeung-Levy lab) et al.",
+   "year": 2025,
+   "year_source": "arXiv:2512.02566 (Dec 2025)",
+   "n_params": 427616513
+  }
+ },
+ {
+  "id": "plip",
+  "name": "PLIP",
+  "family": "plip",
+  "adapter": "hf_dual_encoder",
+  "source": {
+   "type": "hf_hub",
+   "repo": "vinid/plip",
+   "revision": "67ade53ddd32195868f422585f72698ef5d15094",
+   "subfolder": null,
+   "filename": null,
+   "arch": null,
+   "tag": null,
+   "path": null
+  },
+  "modalities": [
+   "image",
+   "text"
+  ],
+  "description": "Pathology Language-Image Pretraining: CLIP ViT-B/32 fine-tuned on OpenPath (~208K pathology image-text pairs from medical Twitter and LAION); github.com/PathologyFoundation/plip.",
+  "paper": "https://www.nature.com/articles/s41591-023-02504-3",
+  "license": "see model card (research use)",
+  "params": {
+   "max_length": 77,
+   "padding": "max_length"
+  },
+  "tags": [
+   "clip",
+   "vit-b-32",
+   "pathology"
+  ],
+  "status": "ready",
+  "status_reason": "",
+  "python_env": null,
+  "metadata": {
+   "organization": "Stanford (Zou lab) et al.",
+   "year": 2023,
+   "year_source": "Huang et al., Nature Medicine 2023",
+   "n_params": 151277313
+  }
+ },
+ {
+  "id": "pmc-clip",
+  "name": "PMC-CLIP",
+  "family": "pmc-clip",
+  "adapter": "pmc_clip",
+  "source": {
+   "type": "local",
+   "repo": null,
+   "revision": null,
+   "subfolder": null,
+   "filename": null,
+   "arch": null,
+   "tag": null,
+   "path": "<local path>"
+  },
+  "modalities": [
+   "image",
+   "text"
+  ],
+  "description": "ModifiedResNet-50 + PubMedBERT trained on PMC-OA (official release weights).",
+  "paper": "https://arxiv.org/abs/2303.07240",
+  "license": "MIT",
+  "params": {
+   "text_backbone": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext"
+  },
+  "tags": [
+   "clip",
+   "resnet-50",
+   "pubmedbert"
+  ],
+  "status": "ready",
+  "status_reason": "",
+  "python_env": null,
+  "metadata": {
+   "organization": "Shanghai AI Lab",
+   "year": 2023,
+   "year_source": "arXiv:2303.07240 (Mar 2023)",
+   "n_params": 147274592
+  }
+ },
+ {
+  "id": "quiltnet-b-16",
+  "name": "QuiltNet-B-16",
+  "family": "quiltnet",
+  "adapter": "open_clip",
+  "source": {
+   "type": "hf_hub",
+   "repo": "wisdomik/QuiltNet-B-16",
+   "revision": "a5a588b6cec62d610bfc25f64dfe1df30fa6af98",
+   "subfolder": null,
+   "filename": null,
+   "arch": null,
+   "tag": null,
+   "path": null
+  },
+  "modalities": [
+   "image",
+   "text"
+  ],
+  "description": "CLIP ViT-B/16 (OpenAI text tower) fine-tuned on Quilt-1M: ~1M histopathology image-text pairs from educational YouTube videos, plus PubMed (PMC-OA), Twitter (OpenPath) and LAION pathology subsets.",
+  "paper": "https://arxiv.org/abs/2306.11207",
+  "license": "MIT",
+  "params": {},
+  "tags": [
+   "clip",
+   "vit-b-16",
+   "pathology"
+  ],
+  "status": "ready",
+  "status_reason": "",
+  "python_env": null,
+  "metadata": {
+   "organization": "University of Washington",
+   "year": 2023,
+   "n_params": 149620737,
+   "year_source": "Ikezogwo et al., Quilt-1M, NeurIPS 2023 Datasets & Benchmarks",
+   "training_data_overlap": "Quilt-1M includes the pathology subsets of PMC-OA (PubMed Central figures) and OpenPath (Twitter/LAION), so PMC-derived benchmarks (BIOMEDICA cards, ARCH) may overlap its training data."
+  }
+ },
+ {
+  "id": "quiltnet-b-32",
+  "name": "QuiltNet-B-32",
+  "family": "quiltnet",
+  "adapter": "open_clip",
+  "source": {
+   "type": "hf_hub",
+   "repo": "wisdomik/QuiltNet-B-32",
+   "revision": "8ce77289ce35a90b2f1db1137dfa4bc2df175e33",
+   "subfolder": null,
+   "filename": null,
+   "arch": null,
+   "tag": null,
+   "path": null
+  },
+  "modalities": [
+   "image",
+   "text"
+  ],
+  "description": "CLIP ViT-B/32 (OpenAI text tower) fine-tuned on Quilt-1M: ~1M histopathology image-text pairs from educational YouTube videos, plus PubMed (PMC-OA), Twitter (OpenPath) and LAION pathology subsets.",
+  "paper": "https://arxiv.org/abs/2306.11207",
+  "license": "MIT",
+  "params": {},
+  "tags": [
+   "clip",
+   "vit-b-32",
+   "pathology"
+  ],
+  "status": "ready",
+  "status_reason": "",
+  "python_env": null,
+  "metadata": {
+   "organization": "University of Washington",
+   "year": 2023,
+   "n_params": 151277313,
+   "year_source": "Ikezogwo et al., Quilt-1M, NeurIPS 2023 Datasets & Benchmarks",
+   "training_data_overlap": "Quilt-1M includes the pathology subsets of PMC-OA (PubMed Central figures) and OpenPath (Twitter/LAION), so PMC-derived benchmarks (BIOMEDICA cards, ARCH) may overlap its training data."
+  }
+ },
+ {
+  "id": "embeddinggemma-2",
+  "name": "E-Gemma",
+  "family": "embeddinggemma",
+  "adapter": "sentence_transformers",
+  "source": {
+   "type": "hf_hub",
+   "repo": "google/embeddinggemma-2",
+   "revision": "f9972ac22e696a105c482202646979e33e4b5a1e",
+   "subfolder": null,
+   "filename": null,
+   "arch": null,
+   "tag": null,
+   "path": null
+  },
+  "modalities": [
+   "image",
+   "text"
+  ],
+  "description": "General-purpose multimodal embedding model (Google DeepMind); 768-d unified space, asymmetric task prompts. Text and image towers only; the audio encoder is not loaded.",
+  "paper": null,
+  "license": "Apache-2.0",
+  "params": {
+   "query_prompt_name": "SearchQuery",
+   "document_prompt_name": "Document",
+   "config_kwargs": {
+    "audio_config": null
+   }
+  },
+  "tags": [
+   "embeddinggemma",
+   "multimodal",
+   "text-embedding"
+  ],
+  "status": "ready",
+  "status_reason": "",
+  "python_env": ".venv-gemma",
+  "metadata": {
+   "organization": "Google",
+   "year": 2026,
+   "year_source": "google/embeddinggemma-2 release (arXiv 2610.37364)",
+   "n_params": 438760448
+  }
+ }
+]

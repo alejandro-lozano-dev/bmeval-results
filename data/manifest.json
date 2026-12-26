@@ -1,0 +1,43 @@
+{
+ "generated_at": "2026-12-26T07:15:51Z",
+ "bmeval_version": "0.1.0",
+ "schema": "results.csv v1",
+ "columns": [
+  "model_id",
+  "model_name",
+  "model_version",
+  "benchmark_id",
+  "benchmark_name",
+  "modality",
+  "submodality",
+  "task",
+  "evaluation_type",
+  "direction",
+  "metric",
+  "value",
+  "dataset_split",
+  "evaluation_config",
+  "experiment_id",
+  "timestamp",
+  "status",
+  "seed",
+  "metadata",
+  "ci_low",
+  "ci_high",
+  "n",
+  "model_family",
+  "higher_is_better",
+  "primary_metric",
+  "is_current",
+  "collection",
+  "domain",
+  "source"
+ ],
+ "n_rows": 40529,
+ "status_counts": {
+  "success": 5292,
+  "blocked": 399
+ },
+ "n_experiments": 5691,
+ "n_superseded_experiments": 280
+}
