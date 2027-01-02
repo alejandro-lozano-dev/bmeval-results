@@ -1,0 +1,320 @@
+[
+ {
+  "name": "zero_shot_by_submodality",
+  "description": "Mean rank on each task's primary metric, zero-shot classification, per submodality.",
+  "evaluation_type": "zero_shot",
+  "metric": "primary",
+  "group_by": [
+   "submodality"
+  ],
+  "method": "mean_rank",
+  "filters": {},
+  "hierarchy": [],
+  "equivalent_metrics": [],
+  "bootstrap": 0,
+  "ci": 0.95
+ },
+ {
+  "name": "linear_probe_by_submodality",
+  "description": "Mean rank on each task's primary metric, linear probe, per submodality.",
+  "evaluation_type": "linear_probe",
+  "metric": "primary",
+  "group_by": [
+   "submodality"
+  ],
+  "method": "mean_rank",
+  "filters": {
+   "task": [
+    "linear_probe"
+   ]
+  },
+  "hierarchy": [],
+  "equivalent_metrics": [],
+  "bootstrap": 0,
+  "ci": 0.95
+ },
+ {
+  "name": "retrieval_p1_by_direction",
+  "description": "Mean Precision@1 per retrieval direction (same metric in every cell, so a mean is valid).",
+  "evaluation_type": "retrieval",
+  "metric": "precision@1",
+  "group_by": [
+   "direction"
+  ],
+  "method": "mean",
+  "filters": {},
+  "hierarchy": [],
+  "equivalent_metrics": [],
+  "bootstrap": 0,
+  "ci": 0.95
+ },
+ {
+  "name": "retrieval_rank_by_modality",
+  "description": "Mean rank on Precision@1 for retrieval, per modality.",
+  "evaluation_type": "retrieval",
+  "metric": "precision@1",
+  "group_by": [
+   "modality"
+  ],
+  "method": "mean_rank",
+  "filters": {},
+  "hierarchy": [],
+  "equivalent_metrics": [],
+  "bootstrap": 0,
+  "ci": 0.95
+ },
+ {
+  "name": "overall_zero_shot",
+  "description": "Mean rank across all zero-shot tasks.",
+  "evaluation_type": "zero_shot",
+  "metric": "primary",
+  "group_by": [],
+  "method": "mean_rank",
+  "filters": {},
+  "hierarchy": [],
+  "equivalent_metrics": [],
+  "bootstrap": 0,
+  "ci": 0.95
+ },
+ {
+  "name": "overall_linear_probe",
+  "description": "Mean rank across all linear-probe tasks.",
+  "evaluation_type": "linear_probe",
+  "metric": "primary",
+  "group_by": [],
+  "method": "mean_rank",
+  "filters": {
+   "task": [
+    "linear_probe"
+   ]
+  },
+  "hierarchy": [],
+  "equivalent_metrics": [],
+  "bootstrap": 0,
+  "ci": 0.95
+ },
+ {
+  "name": "bioloom_zero_shot_overall",
+  "description": "BioLoom zero-shot Overall accuracy (task -> source -> domain, domains weighted equally).",
+  "evaluation_type": "zero_shot",
+  "metric": "accuracy",
+  "group_by": [],
+  "method": "hierarchical_mean",
+  "filters": {
+   "collection": [
+    "bioloom-zero-shot"
+   ]
+  },
+  "hierarchy": [
+   "source",
+   "domain"
+  ],
+  "equivalent_metrics": [],
+  "bootstrap": 1000,
+  "ci": 0.95
+ },
+ {
+  "name": "bioloom_zero_shot_by_domain",
+  "description": "BioLoom zero-shot accuracy per domain (tasks averaged within source, sources within domain).",
+  "evaluation_type": "zero_shot",
+  "metric": "accuracy",
+  "group_by": [
+   "domain"
+  ],
+  "method": "hierarchical_mean",
+  "filters": {
+   "collection": [
+    "bioloom-zero-shot"
+   ]
+  },
+  "hierarchy": [
+   "source"
+  ],
+  "equivalent_metrics": [],
+  "bootstrap": 0,
+  "ci": 0.95
+ },
+ {
+  "name": "bioloom_zero_shot_by_domain_f1",
+  "description": "BioLoom zero-shot macro-F1 per domain (tasks averaged within source, sources within domain).",
+  "evaluation_type": "zero_shot",
+  "metric": "f1_macro",
+  "group_by": [
+   "domain"
+  ],
+  "method": "hierarchical_mean",
+  "filters": {
+   "collection": [
+    "bioloom-zero-shot"
+   ]
+  },
+  "hierarchy": [
+   "source"
+  ],
+  "equivalent_metrics": [],
+  "bootstrap": 1000,
+  "ci": 0.95
+ },
+ {
+  "name": "bioloom_zero_shot_overall_f1",
+  "description": "BioLoom zero-shot Overall macro-F1 (semantic classes; multilabel = mean per-label F1).",
+  "evaluation_type": "zero_shot",
+  "metric": "f1_macro",
+  "group_by": [],
+  "method": "hierarchical_mean",
+  "filters": {
+   "collection": [
+    "bioloom-zero-shot"
+   ]
+  },
+  "hierarchy": [
+   "source",
+   "domain"
+  ],
+  "equivalent_metrics": [],
+  "bootstrap": 1000,
+  "ci": 0.95
+ },
+ {
+  "name": "bioloom_zero_shot_overall_auc",
+  "description": "BioLoom zero-shot Overall AUC. The suite's AUC column is contract-specific: pooled one-vs-rest AUROC (fixed classes / presence), mean per-label AUROC (multilabel), flattened sample-option AUROC (uBench multiple choice) - declared here as equivalent metrics.",
+  "evaluation_type": "zero_shot",
+  "metric": "auroc_macro",
+  "group_by": [],
+  "method": "hierarchical_mean",
+  "filters": {
+   "collection": [
+    "bioloom-zero-shot"
+   ]
+  },
+  "hierarchy": [
+   "source",
+   "domain"
+  ],
+  "equivalent_metrics": [
+   "auroc_sample_option"
+  ],
+  "bootstrap": 1000,
+  "ci": 0.95
+ },
+ {
+  "name": "bioloom_zero_shot_overall_precision",
+  "description": "BioLoom zero-shot Overall macro-precision (derived from saved predictions; multilabel = mean per-label precision).",
+  "evaluation_type": "zero_shot",
+  "metric": "precision_macro",
+  "group_by": [],
+  "method": "hierarchical_mean",
+  "filters": {
+   "collection": [
+    "bioloom-zero-shot"
+   ]
+  },
+  "hierarchy": [
+   "source",
+   "domain"
+  ],
+  "equivalent_metrics": [],
+  "bootstrap": 1000,
+  "ci": 0.95
+ },
+ {
+  "name": "bioloom_zero_shot_overall_recall",
+  "description": "BioLoom zero-shot Overall macro-recall (derived from saved predictions; multilabel = mean per-label recall).",
+  "evaluation_type": "zero_shot",
+  "metric": "recall_macro",
+  "group_by": [],
+  "method": "hierarchical_mean",
+  "filters": {
+   "collection": [
+    "bioloom-zero-shot"
+   ]
+  },
+  "hierarchy": [
+   "source",
+   "domain"
+  ],
+  "equivalent_metrics": [],
+  "bootstrap": 1000,
+  "ci": 0.95
+ },
+ {
+  "name": "retrieval_mean_r1",
+  "description": "Mean Recall@1 over all retrieval tasks (each task weighted equally).",
+  "evaluation_type": "retrieval",
+  "metric": "hit@1",
+  "group_by": [],
+  "method": "mean",
+  "filters": {
+   "benchmark_id": [
+    "arch-books",
+    "bioloom-bench",
+    "biomedflickr",
+    "biomedflickr-v2",
+    "chexpert",
+    "mimic-cxr-test",
+    "open-i",
+    "rocov2"
+   ]
+  },
+  "hierarchy": [],
+  "equivalent_metrics": [],
+  "bootstrap": 1000,
+  "ci": 0.95
+ },
+ {
+  "name": "linear_probe_mean_auroc",
+  "description": "Mean AUROC over all linear-probe datasets (each dataset weighted equally).",
+  "evaluation_type": "linear_probe",
+  "metric": "auroc_macro",
+  "group_by": [],
+  "method": "mean",
+  "filters": {
+   "task": [
+    "linear_probe"
+   ],
+   "benchmark_id": [
+    "bach",
+    "breakhis-40x",
+    "chexpert",
+    "nct-crc",
+    "nih-cxr14",
+    "pcam",
+    "renalcell",
+    "sicapv2",
+    "skincancer"
+   ]
+  },
+  "hierarchy": [],
+  "equivalent_metrics": [],
+  "bootstrap": 10000,
+  "ci": 0.95
+ },
+ {
+  "name": "linear_probe_mean_f1",
+  "description": "Mean macro-F1 over all linear-probe datasets (each dataset weighted equally).",
+  "evaluation_type": "linear_probe",
+  "metric": "f1_macro",
+  "group_by": [],
+  "method": "mean",
+  "filters": {
+   "task": [
+    "linear_probe"
+   ],
+   "benchmark_id": [
+    "bach",
+    "breakhis-40x",
+    "chexpert",
+    "nct-crc",
+    "nih-cxr14",
+    "pcam",
+    "renalcell",
+    "sicapv2",
+    "skincancer"
+   ]
+  },
+  "hierarchy": [],
+  "equivalent_metrics": [],
+  "bootstrap": 10000,
+  "ci": 0.95
+ }
+]

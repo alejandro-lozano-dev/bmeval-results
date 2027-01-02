@@ -1,0 +1,2062 @@
+{
+ "description": "Chance-level (\"Random\") reference scores for the overview leaderboard headlines.",
+ "draws": 50,
+ "random": {
+  "bioloom_zero_shot_overall_f1": {
+   "value": 0.2017694769633723,
+   "n_cells": 67,
+   "n_cells_total": 67
+  },
+  "retrieval_mean_r1": {
+   "value": 0.02258146146057326,
+   "n_cells": 18,
+   "n_cells_total": 18
+  },
+  "linear_probe_mean_auroc": {
+   "value": 0.5,
+   "n_cells": 9,
+   "n_cells_total": 9
+  }
+ },
+ "per_task": {
+  "zero_shot": {
+   "bach:zero_shot": {
+    "n_options": "4",
+    "metrics": {
+     "accuracy": 0.25524999886751176,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.25525000333786013,
+     "f1_macro": 0.25444562643766405
+    }
+   },
+   "bbbc021:zero_shot": {
+    "n_options": "12",
+    "metrics": {
+     "accuracy": 0.08377272754907608,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.08332093338171641,
+     "f1_macro": 0.07736520558595657
+    }
+   },
+   "bioloom-acevedo-et-al-2020:cell_type": {
+    "n_options": "6",
+    "metrics": {
+     "accuracy": 0.16581250011920928,
+     "f1_macro": 0.16050771527820162
+    }
+   },
+   "bioloom-bacteria2026:bacteria_gram": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.49068027436733247,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.46612536668777466
+    }
+   },
+   "bioloom-bacteria2026:bacteria_morphology": {
+    "n_options": "6",
+    "metrics": {
+     "accuracy": 0.1645578233897686,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.11815602466464042
+    }
+   },
+   "bioloom-breastmnist:breast_ultrasound": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.4894871759414673,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.4634015667438507
+    }
+   },
+   "bioloom-burgess-et-al-2024:contour": {
+    "n_options": "4",
+    "metrics": {
+     "accuracy": 0.25083333283662795,
+     "f1_macro": 0.21465967416763307
+    }
+   },
+   "bioloom-burgess-et-al-2024:eccentricity": {
+    "n_options": "4",
+    "metrics": {
+     "accuracy": 0.250666663646698,
+     "f1_macro": 0.21511585831642152
+    }
+   },
+   "bioloom-burgess-et-al-2024:texture": {
+    "n_options": "4",
+    "metrics": {
+     "accuracy": 0.2500999990105629,
+     "f1_macro": 0.2143515646457672
+    }
+   },
+   "bioloom-chestmnist:multilabel_chest_findings": {
+    "n_options": "14",
+    "metrics": {
+     "accuracy": 0.49994542479515075,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.08898257657885551
+    }
+   },
+   "bioloom-chexpert:chest_finding": {
+    "n_options": "5",
+    "metrics": {
+     "accuracy": 0.20051282346248628,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.13183556109666825
+    }
+   },
+   "bioloom-coos7:subcellular_localization": {
+    "n_options": "7",
+    "metrics": {
+     "accuracy": 0.14288204342126845,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.1359037485718727
+    }
+   },
+   "bioloom-cytodata:cytodata": {
+    "n_options": "10",
+    "metrics": {
+     "accuracy": 0.09946000024676323,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.07954862408339977
+    }
+   },
+   "bioloom-deepdrid:dr_severity": {
+    "n_options": "5",
+    "metrics": {
+     "accuracy": 0.19769999951124193,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.17228007256984712
+    }
+   },
+   "bioloom-derm12345:derm12345": {
+    "n_options": "9",
+    "metrics": {
+     "accuracy": 0.11206438645720482,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.07147772051393986
+    }
+   },
+   "bioloom-dermamnist:skin_lesion": {
+    "n_options": "7",
+    "metrics": {
+     "accuracy": 0.14346134632825852,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.09543782889842987
+    }
+   },
+   "bioloom-dresden-surgical-anatomy:abdominal_wall_presence": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.4979197829961777,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.49760415852069856
+    }
+   },
+   "bioloom-dresden-surgical-anatomy:colon_presence": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.5013120347261428,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.497501220703125
+    }
+   },
+   "bioloom-dresden-surgical-anatomy:inferior_mesenteric_artery_presence": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.5001155650615692,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.40295991420745847
+    }
+   },
+   "bioloom-dresden-surgical-anatomy:intestinal_veins_presence": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.5003670936822892,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.404807847738266
+    }
+   },
+   "bioloom-dresden-surgical-anatomy:liver_presence": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.5007205975055694,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.41529288291931155
+    }
+   },
+   "bioloom-dresden-surgical-anatomy:multilabel_anatomy": {
+    "n_options": "10",
+    "metrics": {
+     "accuracy": 0.49969748497009275,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.2376260468363762
+    }
+   },
+   "bioloom-dresden-surgical-anatomy:pancreas_presence": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.5006594151258469,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.4277973860502243
+    }
+   },
+   "bioloom-dresden-surgical-anatomy:small_intestine_presence": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.49995921313762665,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.4816692835092545
+    }
+   },
+   "bioloom-dresden-surgical-anatomy:spleen_presence": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.4986471790075302,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.40191542625427246
+    }
+   },
+   "bioloom-dresden-surgical-anatomy:stomach_presence": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.500441877245903,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.4572523558139801
+    }
+   },
+   "bioloom-dresden-surgical-anatomy:ureter_presence": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.4982392942905426,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.41454332768917085
+    }
+   },
+   "bioloom-dresden-surgical-anatomy:vesicular_glands_presence": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.49906866312026976,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.39486808836460113
+    }
+   },
+   "bioloom-empiar-sbfsem:structure_identification": {
+    "n_options": "6",
+    "metrics": {
+     "accuracy": 0.16769497334957123,
+     "f1_macro": 0.1335921961069107
+    }
+   },
+   "bioloom-eulenberg-et-al-2017:brightfield": {
+    "n_options": "6",
+    "metrics": {
+     "accuracy": 0.1643068641424179,
+     "f1_macro": 0.11707289338111877
+    }
+   },
+   "bioloom-eulenberg-et-al-2017:darkfield": {
+    "n_options": "6",
+    "metrics": {
+     "accuracy": 0.16783310920000077,
+     "f1_macro": 0.12013136938214303
+    }
+   },
+   "bioloom-eulenberg-et-al-2017:epifluorescence": {
+    "n_options": "6",
+    "metrics": {
+     "accuracy": 0.16995962411165239,
+     "f1_macro": 0.12094174832105636
+    }
+   },
+   "bioloom-gastrovision:gastrovision": {
+    "n_options": "22",
+    "metrics": {
+     "accuracy": 0.045334173813462254,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.033970471359789374
+    }
+   },
+   "bioloom-ham10000:skin_lesion": {
+    "n_options": "7",
+    "metrics": {
+     "accuracy": 0.14202380895614625,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.10276817187666892
+    }
+   },
+   "bioloom-hussain-et-al-2019:cell_type": {
+    "n_options": "5",
+    "metrics": {
+     "accuracy": 0.19658031046390534,
+     "f1_macro": 0.1472108778953552
+    }
+   },
+   "bioloom-hyperkvasir:hyperkvasir": {
+    "n_options": "23",
+    "metrics": {
+     "accuracy": 0.043809791654348375,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.0336338209733367
+    }
+   },
+   "bioloom-icpr2020-pollen:pollen_classification": {
+    "n_options": "5",
+    "metrics": {
+     "accuracy": 0.19880000084638597,
+     "f1_macro": 0.17547901773452756
+    }
+   },
+   "bioloom-jung-et-al-2022:cell_type": {
+    "n_options": "6",
+    "metrics": {
+     "accuracy": 0.16690000027418136,
+     "f1_macro": 0.15143877347310386
+    }
+   },
+   "bioloom-kather-et-al-2016:tissue_classification": {
+    "n_options": "6",
+    "metrics": {
+     "accuracy": 0.16585999995470047,
+     "f1_macro": 0.16046521981557213
+    }
+   },
+   "bioloom-kather-et-al-2018-val7k:tissue_classification": {
+    "n_options": "6",
+    "metrics": {
+     "accuracy": 0.16806697160005568,
+     "f1_macro": 0.16038179469108582
+    }
+   },
+   "bioloom-ku-optofil:ku_optofil": {
+    "n_options": "13",
+    "metrics": {
+     "accuracy": 0.07635732844471932,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.0407174713909626
+    }
+   },
+   "bioloom-lc25000:colon_tissue": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.49734584271907806,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.497260999083519
+    }
+   },
+   "bioloom-lc25000:lung_tissue": {
+    "n_options": "3",
+    "metrics": {
+     "accuracy": 0.3316740494966507,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.3316152554750442
+    }
+   },
+   "bioloom-lids:lids_helminth_eggs": {
+    "n_options": "9",
+    "metrics": {
+     "accuracy": 0.10992199495434761,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.07319216430187225
+    }
+   },
+   "bioloom-lids:lids_helminth_larvae": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.4987227612733841,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.4168389797210693
+    }
+   },
+   "bioloom-lids:lids_protozoan_cysts": {
+    "n_options": "7",
+    "metrics": {
+     "accuracy": 0.14231962591409683,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.10244379550218582
+    }
+   },
+   "bioloom-medimeta-aml:medimeta_aml": {
+    "n_options": "15",
+    "metrics": {
+     "accuracy": 0.06664670638740063,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.03131084516644478
+    }
+   },
+   "bioloom-nirschl-et-al-2018:tissue_classification": {
+    "n_options": "3",
+    "metrics": {
+     "accuracy": 0.33174999952316286,
+     "f1_macro": 0.265330160856247
+    }
+   },
+   "bioloom-nirschl-unpub-fluorescence:structure_identification": {
+    "n_options": "6",
+    "metrics": {
+     "accuracy": 0.16779443234205246,
+     "f1_macro": 0.13570359127862114
+    }
+   },
+   "bioloom-octmnist:octmnist": {
+    "n_options": "4",
+    "metrics": {
+     "accuracy": 0.24991999924182892,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.249741892516613
+    }
+   },
+   "bioloom-omnipose:omnipose_modality": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.5043049317598343,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.48984671115875245
+    }
+   },
+   "bioloom-organmnist-2d:organamnist": {
+    "n_options": "11",
+    "metrics": {
+     "accuracy": 0.09040724501013755,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.08616383880376816
+    }
+   },
+   "bioloom-organmnist-2d:organcmnist": {
+    "n_options": "11",
+    "metrics": {
+     "accuracy": 0.09167234644293785,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.0869875168800354
+    }
+   },
+   "bioloom-organmnist-2d:organsmnist": {
+    "n_options": "11",
+    "metrics": {
+     "accuracy": 0.09123598024249077,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.08470833167433739
+    }
+   },
+   "bioloom-papila:papila": {
+    "n_options": "3",
+    "metrics": {
+     "accuracy": 0.3377459007501602,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.296307747066021
+    }
+   },
+   "bioloom-patchcamelyon:metastasis": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.499957275390625,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.4999521201848984
+    }
+   },
+   "bioloom-pneumoniamnist:pneumonia": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.4955769234895706,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.48795040249824523
+    }
+   },
+   "bioloom-raabin-wbc:raabin_wbc": {
+    "n_options": "5",
+    "metrics": {
+     "accuracy": 0.20091669261455536,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.1350632303953171
+    }
+   },
+   "bioloom-retinamnist:dr_severity": {
+    "n_options": "5",
+    "metrics": {
+     "accuracy": 0.19380000054836274,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.1734152689576149
+    }
+   },
+   "bioloom-rfmid:rfmid": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.4976562511920929,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.45150436997413634
+    }
+   },
+   "bioloom-rsna-pneumonia:pneumonia": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.49973766684532167,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.45873554289340973
+    }
+   },
+   "bioloom-tang-et-al-2019:tissue_classification": {
+    "n_options": "5",
+    "metrics": {
+     "accuracy": 0.2019551944732666,
+     "f1_macro": 0.1499819130897522
+    }
+   },
+   "bioloom-tissuemnist:tissuemnist": {
+    "n_options": "8",
+    "metrics": {
+     "accuracy": 0.12481937482953072,
+     "auroc_macro": 0.5,
+     "f1_macro": 0.10837646096944809
+    }
+   },
+   "bioloom-ubench-coarse-attributes:domain": {
+    "n_options": "6",
+    "metrics": {
+     "accuracy": 0.16755529820919038,
+     "f1_macro": 0.07702444314956665
+    }
+   },
+   "bioloom-ubench-coarse-attributes:modality": {
+    "n_options": "4",
+    "metrics": {
+     "accuracy": 0.24948534935712816,
+     "f1_macro": 0.18000269562005997
+    }
+   },
+   "bioloom-ubench-coarse-attributes:stain": {
+    "n_options": "5\u20136",
+    "metrics": {
+     "accuracy": 0.17043959021568297,
+     "f1_macro": 0.05581766149272091
+    }
+   },
+   "bioloom-ubench-coarse-attributes:submodality": {
+    "n_options": "6",
+    "metrics": {
+     "accuracy": 0.16712039440870285,
+     "f1_macro": 0.07631700847459875
+    }
+   },
+   "bioloom-wong-et-al-2022:tissue_classification": {
+    "n_options": "5",
+    "metrics": {
+     "accuracy": 0.20252500087022782,
+     "f1_macro": 0.17968827772140503
+    }
+   },
+   "bioloom-wu-et-al-2023:tissue_classification": {
+    "n_options": "3",
+    "metrics": {
+     "accuracy": 0.328359375,
+     "f1_macro": 0.25427346030871073
+    }
+   },
+   "breakhis-40x:zero_shot": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.5027907019853592,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.5053664767742156,
+     "f1_macro": 0.47450531005859375
+    }
+   },
+   "cellmap-organelles:zero_shot": {
+    "n_options": "9",
+    "metrics": {
+     "accuracy": 0.1096281798183918,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.1106402313709259,
+     "f1_macro": 0.09325358867645264
+    }
+   },
+   "chammi-allen:zero_shot_task1": {
+    "n_options": "6",
+    "metrics": {
+     "accuracy": 0.16702311038970946,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.16922254204750062,
+     "f1_macro": 0.06341978907585144
+    }
+   },
+   "chammi-allen:zero_shot_task2": {
+    "n_options": "6",
+    "metrics": {
+     "accuracy": 0.16631613045930863,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.1658068082729975,
+     "f1_macro": 0.06555463060736656
+    }
+   },
+   "chammi-hpa:zero_shot_task1": {
+    "n_options": "4",
+    "metrics": {
+     "accuracy": 0.24924833327531815,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.2490566250681877,
+     "f1_macro": 0.24251363635063172
+    }
+   },
+   "chammi-hpa:zero_shot_task2": {
+    "n_options": "4",
+    "metrics": {
+     "accuracy": 0.250754086971283,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.25059611052274705,
+     "f1_macro": 0.22751809448003768
+    }
+   },
+   "chammi-hpa-unseen:zero_shot": {
+    "n_options": "3",
+    "metrics": {
+     "accuracy": 0.333081893324852,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.3329278949896495,
+     "f1_macro": 0.33015272319316863
+    }
+   },
+   "chexpert:zero_shot": {
+    "n_options": "5",
+    "metrics": {
+     "accuracy": 0.19765625,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.1911867517232895,
+     "f1_macro": 0.170950578302145
+    }
+   },
+   "kylberg-virus:zero_shot": {
+    "n_options": "15",
+    "metrics": {
+     "accuracy": 0.06566666688770056,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.06535810232162477,
+     "f1_macro": 0.06433165002614259
+    }
+   },
+   "mmbu-bbbc010:phenotype": {
+    "n_options": "2\u20133",
+    "metrics": {
+     "accuracy": 0.437333345413208,
+     "f1_macro": 0.29898682880401606
+    }
+   },
+   "mmbu-bbbc011:phenotype": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.5218181902170181,
+     "f1_macro": 0.5102292770147323
+    }
+   },
+   "mmbu-bccd:cell_type": {
+    "n_options": "3",
+    "metrics": {
+     "accuracy": 0.3280000077188015,
+     "f1_macro": 0.24332101653019586
+    }
+   },
+   "mmbu-bf-vs-fluo:modality": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.47400000736117365,
+     "f1_macro": 0.45198825001716614
+    }
+   },
+   "mmbu-br35h:tumor": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.49,
+     "f1_macro": 0.48047951504588127
+    }
+   },
+   "mmbu-early-pregnancy-us:gestational_age": {
+    "n_options": "3\u20134",
+    "metrics": {
+     "accuracy": 0.29529412478208544,
+     "f1_macro": 0.2154382137060165
+    }
+   },
+   "mmbu-edd2020:lesion": {
+    "n_options": "5\u20137",
+    "metrics": {
+     "accuracy": 0.15142857581377028,
+     "f1_macro": 0.09833552677018777
+    }
+   },
+   "mmbu-endovis18-tip:tip_shape": {
+    "n_options": "3",
+    "metrics": {
+     "accuracy": 0.30600000664591787,
+     "f1_macro": 0.22268467247486118
+    }
+   },
+   "mmbu-endovis23-parts:part": {
+    "n_options": "4",
+    "metrics": {
+     "accuracy": 0.2671428647637367,
+     "f1_macro": 0.200316152771314
+    }
+   },
+   "mmbu-endovis23-tip:tip_shape": {
+    "n_options": "3",
+    "metrics": {
+     "accuracy": 0.33285715103149416,
+     "f1_macro": 0.28119552214940385
+    }
+   },
+   "mmbu-gbm-mgmt:mgmt": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.5096296304464341,
+     "f1_macro": 0.4967624258995056
+    }
+   },
+   "mmbu-hep2:pattern": {
+    "n_options": "5",
+    "metrics": {
+     "accuracy": 0.22666667245328426,
+     "f1_macro": 0.2114463719725609
+    }
+   },
+   "mmbu-hushem:sperm_head": {
+    "n_options": "4",
+    "metrics": {
+     "accuracy": 0.2555000001192093,
+     "f1_macro": 0.25197423100471494
+    }
+   },
+   "mmbu-idrid:dr_grade": {
+    "n_options": "5",
+    "metrics": {
+     "accuracy": 0.19479999907314777,
+     "f1_macro": 0.19034968757629392
+    }
+   },
+   "mmbu-jsiec:fundus_finding": {
+    "n_options": "3\u20139",
+    "metrics": {
+     "accuracy": 0.18755905598402023,
+     "f1_macro": 0.1433405316647428
+    }
+   },
+   "mmbu-kaggle-dr:dr_grade": {
+    "n_options": "5",
+    "metrics": {
+     "accuracy": 0.20516128420829774,
+     "f1_macro": 0.19467571765184402
+    }
+   },
+   "mmbu-knee-oa:kl_grade": {
+    "n_options": "5",
+    "metrics": {
+     "accuracy": 0.20692308165133,
+     "f1_macro": 0.19742353445291522
+    }
+   },
+   "mmbu-mhsma:acrosome": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.5110000026226044,
+     "f1_macro": 0.5049486875534057
+    }
+   },
+   "mmbu-mhsma:head": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.47000000372529027,
+     "f1_macro": 0.45046533226966856
+    }
+   },
+   "mmbu-mhsma:tail": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.4900000050663948,
+     "f1_macro": 0.426755288541317
+    }
+   },
+   "mmbu-mhsma:vacuole": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.4953846314549446,
+     "f1_macro": 0.48802447646856306
+    }
+   },
+   "mmbu-mias:finding": {
+    "n_options": "5",
+    "metrics": {
+     "accuracy": 0.1915384667366743,
+     "f1_macro": 0.179585354072707
+    }
+   },
+   "mmbu-refuge2:glaucoma": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.5142857223749161,
+     "f1_macro": 0.5041223531961441
+    }
+   },
+   "mmbu-retina-cataract:eye_disease": {
+    "n_options": "4",
+    "metrics": {
+     "accuracy": 0.27099999904632566,
+     "f1_macro": 0.2675730247795582
+    }
+   },
+   "mmbu-surgical-tray:instrument": {
+    "n_options": "3\u20135",
+    "metrics": {
+     "accuracy": 0.2178947365283966,
+     "f1_macro": 0.15805576549399467
+    }
+   },
+   "mmbu-suturing-scene:element": {
+    "n_options": "6",
+    "metrics": {
+     "accuracy": 0.18090909451246262,
+     "f1_macro": 0.131239176183939
+    }
+   },
+   "mmbu-tb-sputum:object": {
+    "n_options": "5",
+    "metrics": {
+     "accuracy": 0.1680000041425228,
+     "f1_macro": 0.12573737472295762
+    }
+   },
+   "nih-cxr14:zero_shot": {
+    "n_options": "14",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.12208663299679756
+    }
+   },
+   "opencell:zero_shot": {
+    "n_options": "17",
+    "metrics": {
+     "accuracy": 0.05789855040609836,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.05969874522265266,
+     "f1_macro": 0.046600858345627785
+    }
+   },
+   "renalcell:zero_shot": {
+    "n_options": "6",
+    "metrics": {
+     "accuracy": 0.16712912738323213,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.16815790235996247,
+     "f1_macro": 0.14246500998735429
+    }
+   },
+   "sicapv2:zero_shot": {
+    "n_options": "4",
+    "metrics": {
+     "accuracy": 0.2469010728597641,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.2501085802912712,
+     "f1_macro": 0.2093901041150093
+    }
+   },
+   "skincancer:zero_shot": {
+    "n_options": "16",
+    "metrics": {
+     "accuracy": 0.0625157817453146,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.06257834024727345,
+     "f1_macro": 0.05300891943275929
+    }
+   },
+   "tem-virus:zero_shot": {
+    "n_options": "14",
+    "metrics": {
+     "accuracy": 0.07225012764334679,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.0721219026190894,
+     "f1_macro": 0.06199956856667996
+    }
+   }
+  },
+  "retrieval": {
+   "arch-books:retrieval_i2t": {
+    "n_options": "4270",
+    "metrics": {
+     "hit@1": 0.0004274690257721161,
+     "hit@5": 0.002135492802002358,
+     "hit@10": 0.004266364582135615,
+     "precision@1": 0.0004274690257721161
+    }
+   },
+   "arch-books:retrieval_t2i": {
+    "n_options": "4270",
+    "metrics": {
+     "hit@1": 0.0004274690257721161,
+     "hit@5": 0.002135492802002358,
+     "hit@10": 0.004266364582135615,
+     "precision@1": 0.0004274690257721161
+    }
+   },
+   "bioloom-bench:concise_i2t": {
+    "n_options": "15000",
+    "metrics": {
+     "hit@1": 6.666666666665932e-05,
+     "hit@10": 0.0006666666666665932
+    }
+   },
+   "bioloom-bench:concise_t2i": {
+    "n_options": "15000",
+    "metrics": {
+     "hit@1": 6.666666666665932e-05,
+     "hit@10": 0.0006666666666665932
+    }
+   },
+   "bioloom-bench:original_i2t": {
+    "n_options": "15000",
+    "metrics": {
+     "hit@1": 6.666666666665932e-05,
+     "hit@10": 0.0006666666666665932
+    }
+   },
+   "bioloom-bench:original_t2i": {
+    "n_options": "15000",
+    "metrics": {
+     "hit@1": 6.666666666665932e-05,
+     "hit@10": 0.0006666666666665932
+    }
+   },
+   "bioloom-biomedflickr:same_caption_i2t": {
+    "n_options": "7185",
+    "metrics": {
+     "hit@1": 0.0009070741497814383,
+     "hit@10": 0.008934057702361732
+    }
+   },
+   "bioloom-biomedflickr:same_caption_t2i": {
+    "n_options": "7185",
+    "metrics": {
+     "hit@1": 0.0009070741497814383,
+     "hit@10": 0.008934057702361732
+    }
+   },
+   "biomedflickr:retrieval_i2t": {
+    "n_options": "7185",
+    "metrics": {
+     "hit@1": 0.0009124979600178146,
+     "hit@5": 0.004531650341381146,
+     "hit@10": 0.008987528188597424,
+     "precision@1": 0.0009124979600178146
+    }
+   },
+   "biomedflickr:retrieval_t2i": {
+    "n_options": "7185",
+    "metrics": {
+     "hit@1": 0.0009124979600178146,
+     "hit@5": 0.004531650341381146,
+     "hit@10": 0.008987528188597424,
+     "precision@1": 0.0009124979600178146
+    }
+   },
+   "biomedflickr-v2:retrieval_i2t_gen": {
+    "n_options": "7185",
+    "metrics": {
+     "hit@1": 0.00013917884481562395,
+     "hit@5": 0.0006958942240778976,
+     "hit@10": 0.001391788448155906,
+     "precision@1": 0.00013917884481562395
+    }
+   },
+   "biomedflickr-v2:retrieval_t2i_gen": {
+    "n_options": "7185",
+    "metrics": {
+     "hit@1": 0.00013917884481562395,
+     "hit@5": 0.0006958942240778976,
+     "hit@10": 0.001391788448155906,
+     "precision@1": 0.00013917884481562395
+    }
+   },
+   "chexpert:retrieval_i2t": {
+    "n_options": "10",
+    "metrics": {
+     "hit@1": 0.2,
+     "hit@5": 0.777777777777778,
+     "hit@10": 1.0,
+     "precision@1": 0.2
+    }
+   },
+   "chexpert:retrieval_t2i": {
+    "n_options": "128",
+    "metrics": {
+     "hit@1": 0.2,
+     "hit@5": 0.5807747695852535,
+     "hit@10": 0.7496530717064223,
+     "precision@1": 0.2
+    }
+   },
+   "mimic-cxr-test:retrieval_i2t": {
+    "n_options": "2738",
+    "metrics": {
+     "hit@1": 0.0003788361832307772,
+     "hit@5": 0.0018938889409495878,
+     "hit@10": 0.003787051284015638,
+     "precision@1": 0.0003788361832307772
+    }
+   },
+   "mimic-cxr-test:retrieval_t2i": {
+    "n_options": "2738",
+    "metrics": {
+     "hit@1": 0.0003788361832307772,
+     "hit@5": 0.0018938889409495878,
+     "hit@10": 0.003787051284015638,
+     "precision@1": 0.0003788361832307772
+    }
+   },
+   "open-i:retrieval_i2t": {
+    "n_options": "3666",
+    "metrics": {
+     "hit@1": 0.0011405138681664883,
+     "hit@5": 0.005632843926836909,
+     "hit@10": 0.011096570415767774,
+     "precision@1": 0.0011405138681664883
+    }
+   },
+   "open-i:retrieval_t2i": {
+    "n_options": "3666",
+    "metrics": {
+     "hit@1": 0.0011405138681664883,
+     "hit@5": 0.005632843926836909,
+     "hit@10": 0.011096570415767774,
+     "precision@1": 0.0011405138681664883
+    }
+   },
+   "rocov2:retrieval_i2t": {
+    "n_options": "9927",
+    "metrics": {
+     "hit@1": 0.00010132392982320425,
+     "hit@5": 0.0005066171145245173,
+     "hit@10": 0.0010132278984064673,
+     "precision@1": 0.00010132392982320425
+    }
+   },
+   "rocov2:retrieval_t2i": {
+    "n_options": "9927",
+    "metrics": {
+     "hit@1": 0.00010132392982320425,
+     "hit@5": 0.0005066171145245173,
+     "hit@10": 0.0010132278984064673,
+     "precision@1": 0.00010132392982320425
+    }
+   }
+  },
+  "linear_probe": {
+   "bach:linear_probe": {
+    "n_options": "4",
+    "metrics": {
+     "accuracy": 0.25249999910593035,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.2525000020861626,
+     "f1_macro": 0.24953977316617965
+    }
+   },
+   "bbbc021:linear_probe": {
+    "n_options": "12",
+    "metrics": {
+     "accuracy": 0.08357954546809196,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.08470155497392019,
+     "f1_macro": 0.07755662202835083
+    }
+   },
+   "breakhis-40x:fewshot_k100_s0": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.5124031066894531,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.5069038063287735,
+     "f1_macro": 0.4797123908996582
+    }
+   },
+   "breakhis-40x:fewshot_k100_s1": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.5033591717481614,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.496101114153862,
+     "f1_macro": 0.47072017192840576
+    }
+   },
+   "breakhis-40x:fewshot_k100_s2": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.5000000029802323,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.4969061851501465,
+     "f1_macro": 0.46956439018249513
+    }
+   },
+   "breakhis-40x:fewshot_k10_s0": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.5126615017652512,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.5185269355773926,
+     "f1_macro": 0.485363182425499
+    }
+   },
+   "breakhis-40x:fewshot_k10_s1": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.5023255854845047,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.4991094708442688,
+     "f1_macro": 0.4716060638427734
+    }
+   },
+   "breakhis-40x:fewshot_k10_s2": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.49198966920375825,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.49732667207717896,
+     "f1_macro": 0.4653647691011429
+    }
+   },
+   "breakhis-40x:fewshot_k1_s0": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.4971576273441315,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.4946602076292038,
+     "f1_macro": 0.4669811844825745
+    }
+   },
+   "breakhis-40x:fewshot_k1_s1": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.48423772156238554,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.4805979073047638,
+     "f1_macro": 0.4541726499795914
+    }
+   },
+   "breakhis-40x:fewshot_k1_s2": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.49689923226833344,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.5000529766082764,
+     "f1_macro": 0.46941088140010834
+    }
+   },
+   "breakhis-40x:fewshot_k20_s0": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.49638243615627287,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.49351326525211336,
+     "f1_macro": 0.4660173296928406
+    }
+   },
+   "breakhis-40x:fewshot_k20_s1": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.5012919932603837,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.4993333727121353,
+     "f1_macro": 0.4711842715740204
+    }
+   },
+   "breakhis-40x:fewshot_k20_s2": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.49457364082336425,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.4913527280092239,
+     "f1_macro": 0.464334163069725
+    }
+   },
+   "breakhis-40x:fewshot_k50_s0": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.49741601943969727,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.497930058836937,
+     "f1_macro": 0.4684147447347641
+    }
+   },
+   "breakhis-40x:fewshot_k50_s1": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.503617575764656,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.5030835330486297,
+     "f1_macro": 0.47411517798900604
+    }
+   },
+   "breakhis-40x:fewshot_k50_s2": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.505684757232666,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.5054201424121857,
+     "f1_macro": 0.4759278208017349
+    }
+   },
+   "breakhis-40x:fewshot_k5_s0": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.502583983540535,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.5008324176073075,
+     "f1_macro": 0.47251961529254916
+    }
+   },
+   "breakhis-40x:fewshot_k5_s1": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.49844961762428286,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.4958498626947403,
+     "f1_macro": 0.4683498561382294
+    }
+   },
+   "breakhis-40x:fewshot_k5_s2": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.5165374755859375,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.5143614143133164,
+     "f1_macro": 0.4855575770139694
+    }
+   },
+   "breakhis-40x:linear_probe": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.4976744204759598,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.49872487485408784,
+     "f1_macro": 0.4694224953651428
+    }
+   },
+   "cellmap-organelles:linear_probe": {
+    "n_options": "9",
+    "metrics": {
+     "accuracy": 0.1115459881722927,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.11284540891647339,
+     "f1_macro": 0.09537727981805802
+    }
+   },
+   "chammi-allen:linear_probe_task1": {
+    "n_options": "6",
+    "metrics": {
+     "accuracy": 0.16521459072828293,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.1653897692759832,
+     "f1_macro": 0.06255808472633362
+    }
+   },
+   "chammi-allen:linear_probe_task2": {
+    "n_options": "6",
+    "metrics": {
+     "accuracy": 0.16565852761268615,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.16096471846103672,
+     "f1_macro": 0.06506489142775536
+    }
+   },
+   "chammi-cp:linear_probe_task1": {
+    "n_options": "4",
+    "metrics": {
+     "accuracy": 0.24915422946214677,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.24687430262565613,
+     "f1_macro": 0.21945718824863433
+    }
+   },
+   "chammi-cp:linear_probe_task2": {
+    "n_options": "4",
+    "metrics": {
+     "accuracy": 0.24944800436496734,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.24764052927494049,
+     "f1_macro": 0.20189937502145766
+    }
+   },
+   "chammi-cp:linear_probe_task3": {
+    "n_options": "4",
+    "metrics": {
+     "accuracy": 0.2504218354821205,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.2499456986784935,
+     "f1_macro": 0.2450801745057106
+    }
+   },
+   "chammi-hpa:linear_probe_task1": {
+    "n_options": "4",
+    "metrics": {
+     "accuracy": 0.2519883543252945,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.2528111025691032,
+     "f1_macro": 0.24558141678571702
+    }
+   },
+   "chammi-hpa:linear_probe_task2": {
+    "n_options": "4",
+    "metrics": {
+     "accuracy": 0.24956623315811158,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.24783868342638016,
+     "f1_macro": 0.22620131969451904
+    }
+   },
+   "chexpert:fewshot_k100_s0": {
+    "n_options": "5",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.2736692577600479
+    }
+   },
+   "chexpert:fewshot_k100_s1": {
+    "n_options": "5",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.27218041718006136
+    }
+   },
+   "chexpert:fewshot_k100_s2": {
+    "n_options": "5",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.27621073722839357
+    }
+   },
+   "chexpert:fewshot_k10_s0": {
+    "n_options": "5",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.277401527762413
+    }
+   },
+   "chexpert:fewshot_k10_s1": {
+    "n_options": "5",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.27748664021492003
+    }
+   },
+   "chexpert:fewshot_k10_s2": {
+    "n_options": "5",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.2737499326467514
+    }
+   },
+   "chexpert:fewshot_k1_s0": {
+    "n_options": "5",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.2795973151922226
+    }
+   },
+   "chexpert:fewshot_k1_s1": {
+    "n_options": "5",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.27676263749599456
+    }
+   },
+   "chexpert:fewshot_k1_s2": {
+    "n_options": "5",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.2716439485549927
+    }
+   },
+   "chexpert:fewshot_k20_s0": {
+    "n_options": "5",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.27686792314052583
+    }
+   },
+   "chexpert:fewshot_k20_s1": {
+    "n_options": "5",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.2768211364746094
+    }
+   },
+   "chexpert:fewshot_k20_s2": {
+    "n_options": "5",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.2774083763360977
+    }
+   },
+   "chexpert:fewshot_k50_s0": {
+    "n_options": "5",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.276356041431427
+    }
+   },
+   "chexpert:fewshot_k50_s1": {
+    "n_options": "5",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.2739889889955521
+    }
+   },
+   "chexpert:fewshot_k50_s2": {
+    "n_options": "5",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.2770633101463318
+    }
+   },
+   "chexpert:fewshot_k5_s0": {
+    "n_options": "5",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.27482119798660276
+    }
+   },
+   "chexpert:fewshot_k5_s1": {
+    "n_options": "5",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.2700133204460144
+    }
+   },
+   "chexpert:fewshot_k5_s2": {
+    "n_options": "5",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.27349083721637724
+    }
+   },
+   "chexpert:linear_probe": {
+    "n_options": "5",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.2748847663402557
+    }
+   },
+   "kylberg-virus:linear_probe": {
+    "n_options": "15",
+    "metrics": {
+     "accuracy": 0.06200000084936619,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.06186027208964031,
+     "f1_macro": 0.05988527648150921
+    }
+   },
+   "medmnist-blood:linear_probe": {
+    "n_options": "8",
+    "metrics": {
+     "accuracy": 0.12376497983932495,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.12456148639321327,
+     "f1_macro": 0.11931131631135941
+    }
+   },
+   "medmnist-breast:linear_probe": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.48717948496341706,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.48295740187168124,
+     "f1_macro": 0.457418754696846
+    }
+   },
+   "medmnist-chest:linear_probe": {
+    "n_options": "14",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.0890127293765545
+    }
+   },
+   "medmnist-derma:linear_probe": {
+    "n_options": "7",
+    "metrics": {
+     "accuracy": 0.13875311762094497,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.13798381090164186,
+     "f1_macro": 0.09047923013567924
+    }
+   },
+   "medmnist-oct:linear_probe": {
+    "n_options": "4",
+    "metrics": {
+     "accuracy": 0.2456999972462654,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.24569999873638154,
+     "f1_macro": 0.2453999400138855
+    }
+   },
+   "medmnist-organa:linear_probe": {
+    "n_options": "11",
+    "metrics": {
+     "accuracy": 0.0904994934797287,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.09034847508777272,
+     "f1_macro": 0.08615700528025627
+    }
+   },
+   "medmnist-organc:linear_probe": {
+    "n_options": "11",
+    "metrics": {
+     "accuracy": 0.09068889990448951,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.09082565199245106,
+     "f1_macro": 0.08626151978969573
+    }
+   },
+   "medmnist-organs:linear_probe": {
+    "n_options": "11",
+    "metrics": {
+     "accuracy": 0.08992862701416016,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.09034001339565625,
+     "f1_macro": 0.08367856964468956
+    }
+   },
+   "medmnist-pneumonia:linear_probe": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.4953525632619858,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.4939743667840958,
+     "f1_macro": 0.4866920202970505
+    }
+   },
+   "medmnist-retina:linear_probe": {
+    "n_options": "5",
+    "metrics": {
+     "accuracy": 0.20099999904632568,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.19480818629264832,
+     "f1_macro": 0.17885726690292358
+    }
+   },
+   "medmnist-tissue:linear_probe": {
+    "n_options": "8",
+    "metrics": {
+     "accuracy": 0.12513113617897034,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.12470388263463975,
+     "f1_macro": 0.1085666224360466
+    }
+   },
+   "nct-crc:fewshot_k100_s0": {
+    "n_options": "9",
+    "metrics": {
+     "accuracy": 0.11359331458806991,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.11344864964485168,
+     "f1_macro": 0.10858308896422386
+    }
+   },
+   "nct-crc:fewshot_k100_s1": {
+    "n_options": "9",
+    "metrics": {
+     "accuracy": 0.11149025112390518,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.11146452824274697,
+     "f1_macro": 0.10664792358875275
+    }
+   },
+   "nct-crc:fewshot_k100_s2": {
+    "n_options": "9",
+    "metrics": {
+     "accuracy": 0.11040389984846115,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.1110619452264574,
+     "f1_macro": 0.1059224009513855
+    }
+   },
+   "nct-crc:fewshot_k10_s0": {
+    "n_options": "9",
+    "metrics": {
+     "accuracy": 0.11143454164266586,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.11127534376250373,
+     "f1_macro": 0.10660407394170761
+    }
+   },
+   "nct-crc:fewshot_k10_s1": {
+    "n_options": "9",
+    "metrics": {
+     "accuracy": 0.11210306286811829,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.11199779510498047,
+     "f1_macro": 0.10723110213875771
+    }
+   },
+   "nct-crc:fewshot_k10_s2": {
+    "n_options": "9",
+    "metrics": {
+     "accuracy": 0.11200557202100754,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.11153667436705697,
+     "f1_macro": 0.10705731064081192
+    }
+   },
+   "nct-crc:fewshot_k1_s0": {
+    "n_options": "9",
+    "metrics": {
+     "accuracy": 0.11247910931706429,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.11263765825165643,
+     "f1_macro": 0.10775036364793777
+    }
+   },
+   "nct-crc:fewshot_k1_s1": {
+    "n_options": "9",
+    "metrics": {
+     "accuracy": 0.11076601594686508,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.11040512853198581,
+     "f1_macro": 0.10584762766957283
+    }
+   },
+   "nct-crc:fewshot_k1_s2": {
+    "n_options": "9",
+    "metrics": {
+     "accuracy": 0.11257660165429115,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.11269006662898595,
+     "f1_macro": 0.10772745609283448
+    }
+   },
+   "nct-crc:fewshot_k20_s0": {
+    "n_options": "9",
+    "metrics": {
+     "accuracy": 0.1132869079709053,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.11335760487450494,
+     "f1_macro": 0.10845675319433212
+    }
+   },
+   "nct-crc:fewshot_k20_s1": {
+    "n_options": "9",
+    "metrics": {
+     "accuracy": 0.11345403864979745,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.11350595090124342,
+     "f1_macro": 0.10868463888764382
+    }
+   },
+   "nct-crc:fewshot_k20_s2": {
+    "n_options": "9",
+    "metrics": {
+     "accuracy": 0.11038997173309326,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.11008321642875671,
+     "f1_macro": 0.1055684395134449
+    }
+   },
+   "nct-crc:fewshot_k50_s0": {
+    "n_options": "9",
+    "metrics": {
+     "accuracy": 0.11076601669192314,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.11043131748835247,
+     "f1_macro": 0.10586667582392692
+    }
+   },
+   "nct-crc:fewshot_k50_s1": {
+    "n_options": "9",
+    "metrics": {
+     "accuracy": 0.10933147668838501,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.1094284236431122,
+     "f1_macro": 0.1046412669122219
+    }
+   },
+   "nct-crc:fewshot_k50_s2": {
+    "n_options": "9",
+    "metrics": {
+     "accuracy": 0.11136490255594253,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.11156943175527786,
+     "f1_macro": 0.10671393796801568
+    }
+   },
+   "nct-crc:fewshot_k5_s0": {
+    "n_options": "9",
+    "metrics": {
+     "accuracy": 0.11221448481082916,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.11289265486929152,
+     "f1_macro": 0.10760023891925811
+    }
+   },
+   "nct-crc:fewshot_k5_s1": {
+    "n_options": "9",
+    "metrics": {
+     "accuracy": 0.11055710390210152,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.11099695232179432,
+     "f1_macro": 0.10604257881641388
+    }
+   },
+   "nct-crc:fewshot_k5_s2": {
+    "n_options": "9",
+    "metrics": {
+     "accuracy": 0.110598886013031,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.1115302410390642,
+     "f1_macro": 0.10620453208684921
+    }
+   },
+   "nct-crc:linear_probe": {
+    "n_options": "9",
+    "metrics": {
+     "accuracy": 0.10874651819467544,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.10778992904557123,
+     "f1_macro": 0.10358946025371552
+    }
+   },
+   "nih-cxr14:fewshot_k100_s0": {
+    "n_options": "14",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.12223480641841888
+    }
+   },
+   "nih-cxr14:fewshot_k100_s1": {
+    "n_options": "14",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.12195036113262177
+    }
+   },
+   "nih-cxr14:fewshot_k100_s2": {
+    "n_options": "14",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.12222342193126678
+    }
+   },
+   "nih-cxr14:fewshot_k10_s0": {
+    "n_options": "14",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.12226840034127236
+    }
+   },
+   "nih-cxr14:fewshot_k10_s1": {
+    "n_options": "14",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.12217280864715577
+    }
+   },
+   "nih-cxr14:fewshot_k10_s2": {
+    "n_options": "14",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.12197208926081657
+    }
+   },
+   "nih-cxr14:fewshot_k1_s0": {
+    "n_options": "14",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.121872778236866
+    }
+   },
+   "nih-cxr14:fewshot_k1_s1": {
+    "n_options": "14",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.12214754074811936
+    }
+   },
+   "nih-cxr14:fewshot_k1_s2": {
+    "n_options": "14",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.12220990285277367
+    }
+   },
+   "nih-cxr14:fewshot_k20_s0": {
+    "n_options": "14",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.12219558954238892
+    }
+   },
+   "nih-cxr14:fewshot_k20_s1": {
+    "n_options": "14",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.12195154130458832
+    }
+   },
+   "nih-cxr14:fewshot_k20_s2": {
+    "n_options": "14",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.12166651859879493
+    }
+   },
+   "nih-cxr14:fewshot_k50_s0": {
+    "n_options": "14",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.12191034853458405
+    }
+   },
+   "nih-cxr14:fewshot_k50_s1": {
+    "n_options": "14",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.12216536551713944
+    }
+   },
+   "nih-cxr14:fewshot_k50_s2": {
+    "n_options": "14",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.12220793589949608
+    }
+   },
+   "nih-cxr14:fewshot_k5_s0": {
+    "n_options": "14",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.12179437503218651
+    }
+   },
+   "nih-cxr14:fewshot_k5_s1": {
+    "n_options": "14",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.12151537984609603
+    }
+   },
+   "nih-cxr14:fewshot_k5_s2": {
+    "n_options": "14",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.12233931049704552
+    }
+   },
+   "nih-cxr14:linear_probe": {
+    "n_options": "14",
+    "metrics": {
+     "auroc_macro": 0.5,
+     "f1_macro": 0.12191992625594139
+    }
+   },
+   "pcam:fewshot_k100_s0": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.5004302978515625,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.5004305928945542,
+     "f1_macro": 0.500426372885704
+    }
+   },
+   "pcam:fewshot_k100_s1": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.4995880126953125,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.4995884895324707,
+     "f1_macro": 0.4995862364768982
+    }
+   },
+   "pcam:fewshot_k100_s2": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.4999786376953125,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.4999783247709274,
+     "f1_macro": 0.4999754399061203
+    }
+   },
+   "pcam:fewshot_k10_s0": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.4997650146484375,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.4997642427682877,
+     "f1_macro": 0.4997598499059677
+    }
+   },
+   "pcam:fewshot_k10_s1": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.4997955322265625,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.4997959047555923,
+     "f1_macro": 0.4997939169406891
+    }
+   },
+   "pcam:fewshot_k10_s2": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.5015869140625,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.5015870720148087,
+     "f1_macro": 0.5015819638967514
+    }
+   },
+   "pcam:fewshot_k1_s0": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.50087890625,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.5008788883686066,
+     "f1_macro": 0.5008765399456024
+    }
+   },
+   "pcam:fewshot_k1_s1": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.4996551513671875,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.4996550291776657,
+     "f1_macro": 0.4996524482965469
+    }
+   },
+   "pcam:fewshot_k1_s2": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.49927978515625,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.49927985966205596,
+     "f1_macro": 0.499276927113533
+    }
+   },
+   "pcam:fewshot_k20_s0": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.4994964599609375,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.499496853351593,
+     "f1_macro": 0.49949474036693575
+    }
+   },
+   "pcam:fewshot_k20_s1": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.4986419677734375,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.4986421048641205,
+     "f1_macro": 0.49864031970500944
+    }
+   },
+   "pcam:fewshot_k20_s2": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.500347900390625,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.5003484427928925,
+     "f1_macro": 0.5003428220748901
+    }
+   },
+   "pcam:fewshot_k50_s0": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.5000823974609375,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.5000828981399537,
+     "f1_macro": 0.5000774681568145
+    }
+   },
+   "pcam:fewshot_k50_s1": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.500103759765625,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.5001036554574967,
+     "f1_macro": 0.5000996530056
+    }
+   },
+   "pcam:fewshot_k50_s2": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.499462890625,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.49946283996105195,
+     "f1_macro": 0.4994609415531158
+    }
+   },
+   "pcam:fewshot_k5_s0": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.5007781982421875,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.5007785767316818,
+     "f1_macro": 0.5007751643657684
+    }
+   },
+   "pcam:fewshot_k5_s1": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.4998626708984375,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.4998624473810196,
+     "f1_macro": 0.4998572289943695
+    }
+   },
+   "pcam:fewshot_k5_s2": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.49945068359375,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.4994510531425476,
+     "f1_macro": 0.49944997429847715
+    }
+   },
+   "pcam:linear_probe": {
+    "n_options": "2",
+    "metrics": {
+     "accuracy": 0.4992706298828125,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.49927084147930145,
+     "f1_macro": 0.49926804900169375
+    }
+   },
+   "renalcell:linear_probe": {
+    "n_options": "6",
+    "metrics": {
+     "accuracy": 0.16564810276031494,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.16627897520860038,
+     "f1_macro": 0.14099777042865752
+    }
+   },
+   "sicapv2:linear_probe": {
+    "n_options": "4",
+    "metrics": {
+     "accuracy": 0.249582839012146,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.25275075882673265,
+     "f1_macro": 0.21139632612466813
+    }
+   },
+   "skincancer:linear_probe": {
+    "n_options": "16",
+    "metrics": {
+     "accuracy": 0.06269125156104564,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.06202370934188366,
+     "f1_macro": 0.05309444554150104
+    }
+   },
+   "tem-virus:linear_probe": {
+    "n_options": "14",
+    "metrics": {
+     "accuracy": 0.07462839409708977,
+     "auroc_macro": 0.5,
+     "balanced_accuracy": 0.07413953372410366,
+     "f1_macro": 0.06426339596509933
+    }
+   }
+  }
+ }
+}

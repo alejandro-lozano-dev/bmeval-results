@@ -1,0 +1,83 @@
+name: Submit a model
+description: Ask for a Hugging Face model to be evaluated on the full BIOMEDICA Bench suite.
+title: "[Model] <model name>"
+labels: [model-submission]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please read the [model submission rules](https://alejandro-lozano-dev.github.io/bmeval-results/#/submit) first.
+        We evaluate frozen embeddings under the same protocol as every other model (no fine-tuning, no per-model prompt tuning).
+  - type: input
+    id: repo
+    attributes:
+      label: Hugging Face model repo
+      placeholder: org/model-name
+    validations: {required: true}
+  - type: input
+    id: revision
+    attributes:
+      label: Commit to evaluate
+      description: The 40-character commit hash on the Hub. We pin it; results are tied to this exact checkpoint.
+    validations: {required: true}
+  - type: dropdown
+    id: library
+    attributes:
+      label: How the model loads
+      options:
+        - open_clip (repo has open_clip_config.json + weights)
+        - transformers AutoModel + AutoProcessor (get_image_features / get_text_features)
+        - sentence-transformers
+        - Other (explain in the loading code below)
+    validations: {required: true}
+  - type: checkboxes
+    id: modalities
+    attributes:
+      label: What the model encodes
+      options:
+        - label: Images
+        - label: Text
+  - type: textarea
+    id: code
+    attributes:
+      label: Minimal loading and encoding code
+      description: Load the model, embed one image and one text. It must run as-is in a clean environment.
+      render: python
+    validations: {required: true}
+  - type: textarea
+    id: deps
+    attributes:
+      label: Exact dependencies
+      description: Package versions (e.g. torch==2.5.1, open_clip_torch==2.32.0). Mention anything that conflicts with recent transformers.
+      render: text
+    validations: {required: true}
+  - type: textarea
+    id: details
+    attributes:
+      label: Preprocessing and text settings
+      description: Image size and normalization, tokenizer, context length, required prompt prefixes, whether embeddings should be L2-normalized.
+    validations: {required: true}
+  - type: input
+    id: license
+    attributes:
+      label: License
+    validations: {required: true}
+  - type: input
+    id: paper
+    attributes:
+      label: Paper or technical report (optional)
+  - type: textarea
+    id: training
+    attributes:
+      label: Training data
+      description: What the model was trained on. Flag any overlap with our benchmark sources (e.g. PubMed Central figures, MIMIC-CXR, CheXpert, MedMNIST, ROCOv2).
+    validations: {required: true}
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmations
+      options:
+        - label: The model is public on the Hugging Face Hub (or gated with automatic access) and its license allows benchmarking and publishing results.
+          required: true
+        - label: Inference fits on one 48 GB GPU.
+          required: true

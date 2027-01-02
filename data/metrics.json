@@ -1,0 +1,222 @@
+[
+ {
+  "name": "accuracy",
+  "description": "Top-1 accuracy (multiclass/binary; sample-specific MCQ: chosen option == answer). Multilabel: element-wise accuracy over all (image, label) decisions.",
+  "higher_is_better": true,
+  "range": [
+   0.0,
+   1.0
+  ],
+  "family": "classification"
+ },
+ {
+  "name": "auroc",
+  "description": "Per-class AUROC (metric name suffixed with ::<class>).",
+  "higher_is_better": true,
+  "range": [
+   0.0,
+   1.0
+  ],
+  "family": "classification"
+ },
+ {
+  "name": "auroc_macro",
+  "description": "Unweighted mean one-vs-rest AUROC over classes present in y_true.",
+  "higher_is_better": true,
+  "range": [
+   0.0,
+   1.0
+  ],
+  "family": "classification"
+ },
+ {
+  "name": "auroc_sample_option",
+  "description": "Sample-specific multiple choice: AUROC over the flattened (image, candidate option) pairs, label = option is the answer, score = softmax over the image's own options.",
+  "higher_is_better": true,
+  "range": [
+   0.0,
+   1.0
+  ],
+  "family": "classification"
+ },
+ {
+  "name": "balanced_accuracy",
+  "description": "Mean per-class recall.",
+  "higher_is_better": true,
+  "range": [
+   0.0,
+   1.0
+  ],
+  "family": "classification"
+ },
+ {
+  "name": "f1_macro",
+  "description": "Unweighted mean F1 over classes (multilabel: threshold 0.5).",
+  "higher_is_better": true,
+  "range": [
+   0.0,
+   1.0
+  ],
+  "family": "classification"
+ },
+ {
+  "name": "hit@1",
+  "description": "Fraction of queries with >=1 relevant item in the top-1 (often called Recall@K in the CLIP literature).",
+  "higher_is_better": true,
+  "range": [
+   0.0,
+   1.0
+  ],
+  "family": "retrieval"
+ },
+ {
+  "name": "hit@10",
+  "description": "Fraction of queries with >=1 relevant item in the top-10 (often called Recall@K in the CLIP literature).",
+  "higher_is_better": true,
+  "range": [
+   0.0,
+   1.0
+  ],
+  "family": "retrieval"
+ },
+ {
+  "name": "hit@100",
+  "description": "Fraction of queries with >=1 relevant item in the top-100 (often called Recall@K in the CLIP literature).",
+  "higher_is_better": true,
+  "range": [
+   0.0,
+   1.0
+  ],
+  "family": "retrieval"
+ },
+ {
+  "name": "hit@5",
+  "description": "Fraction of queries with >=1 relevant item in the top-5 (often called Recall@K in the CLIP literature).",
+  "higher_is_better": true,
+  "range": [
+   0.0,
+   1.0
+  ],
+  "family": "retrieval"
+ },
+ {
+  "name": "mrr",
+  "description": "Mean reciprocal rank of the first relevant item.",
+  "higher_is_better": true,
+  "range": [
+   0.0,
+   1.0
+  ],
+  "family": "retrieval"
+ },
+ {
+  "name": "ndcg@10",
+  "description": "Normalized DCG at 10 with binary relevance.",
+  "higher_is_better": true,
+  "range": [
+   0.0,
+   1.0
+  ],
+  "family": "retrieval"
+ },
+ {
+  "name": "precision@1",
+  "description": "Fraction of the top-1 retrieved items that are relevant, averaged over queries.",
+  "higher_is_better": true,
+  "range": [
+   0.0,
+   1.0
+  ],
+  "family": "retrieval"
+ },
+ {
+  "name": "precision@10",
+  "description": "Fraction of the top-10 retrieved items that are relevant, averaged over queries.",
+  "higher_is_better": true,
+  "range": [
+   0.0,
+   1.0
+  ],
+  "family": "retrieval"
+ },
+ {
+  "name": "precision@100",
+  "description": "Fraction of the top-100 retrieved items that are relevant, averaged over queries.",
+  "higher_is_better": true,
+  "range": [
+   0.0,
+   1.0
+  ],
+  "family": "retrieval"
+ },
+ {
+  "name": "precision@5",
+  "description": "Fraction of the top-5 retrieved items that are relevant, averaged over queries.",
+  "higher_is_better": true,
+  "range": [
+   0.0,
+   1.0
+  ],
+  "family": "retrieval"
+ },
+ {
+  "name": "precision_macro",
+  "description": "Unweighted mean precision over classes (multilabel: threshold 0.5; a class never predicted counts 0). Derived from saved predictions at export.",
+  "higher_is_better": true,
+  "range": [
+   0.0,
+   1.0
+  ],
+  "family": "classification"
+ },
+ {
+  "name": "recall@1",
+  "description": "Fraction of all relevant items retrieved in the top-1, averaged over queries.",
+  "higher_is_better": true,
+  "range": [
+   0.0,
+   1.0
+  ],
+  "family": "retrieval"
+ },
+ {
+  "name": "recall@10",
+  "description": "Fraction of all relevant items retrieved in the top-10, averaged over queries.",
+  "higher_is_better": true,
+  "range": [
+   0.0,
+   1.0
+  ],
+  "family": "retrieval"
+ },
+ {
+  "name": "recall@100",
+  "description": "Fraction of all relevant items retrieved in the top-100, averaged over queries.",
+  "higher_is_better": true,
+  "range": [
+   0.0,
+   1.0
+  ],
+  "family": "retrieval"
+ },
+ {
+  "name": "recall@5",
+  "description": "Fraction of all relevant items retrieved in the top-5, averaged over queries.",
+  "higher_is_better": true,
+  "range": [
+   0.0,
+   1.0
+  ],
+  "family": "retrieval"
+ },
+ {
+  "name": "recall_macro",
+  "description": "Unweighted mean recall over classes (multilabel: threshold 0.5). Derived from saved predictions at export.",
+  "higher_is_better": true,
+  "range": [
+   0.0,
+   1.0
+  ],
+  "family": "classification"
+ }
+]
